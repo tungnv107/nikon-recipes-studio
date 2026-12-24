@@ -1,0 +1,125 @@
+<Window xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="using:ZfRecipe"
+ x:Class="ZfRecipe.StudioWindow" Title="Zf Recipe Studio" Width="1230" Height="800" MinWidth="880" MinHeight="570"
+ Background="#111214" Foreground="#E8E8E5" FontSize="13" FontFamily="avares://Avalonia.Fonts.Inter/Assets#Inter" WindowStartupLocation="CenterScreen">
+ <Window.Styles>
+  <Style Selector="TextBlock.label"><Setter Property="Foreground" Value="#A5A7AF"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="FontSize" Value="10"/><Setter Property="LetterSpacing" Value="1.1"/></Style>
+  <Style Selector="TextBlock.readout"><Setter Property="FontFamily" Value="Cascadia Mono, Menlo, Consolas, monospace"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="FontSize" Value="12"/></Style>
+  <Style Selector="Button"><Setter Property="CornerRadius" Value="3"/><Setter Property="Padding" Value="10,5"/><Setter Property="MinHeight" Value="26"/><Setter Property="Background" Value="#17191C"/><Setter Property="BorderBrush" Value="#383A40"/><Setter Property="BorderThickness" Value="1"/><Setter Property="FontWeight" Value="SemiBold"/></Style>
+  <Style Selector="Button.warm"><Setter Property="Foreground" Value="#F0AA50"/></Style>
+  <Style Selector="Button.primary"><Setter Property="Background" Value="#E6B36C"/><Setter Property="Foreground" Value="#171410"/></Style>
+  <Style Selector="Button.mini"><Setter Property="Padding" Value="7,1"/><Setter Property="MinHeight" Value="20"/><Setter Property="FontSize" Value="12"/></Style>
+  <Style Selector="Button.lever"><Setter Property="Background" Value="Transparent"/><Setter Property="BorderThickness" Value="0"/><Setter Property="MinHeight" Value="0"/><Setter Property="Padding" Value="0"/><Setter Property="HorizontalContentAlignment" Value="Center"/><Setter Property="HorizontalAlignment" Value="Stretch"/><Setter Property="Foreground" Value="#DFB27E"/></Style>
+  <Style Selector="ComboBox"><Setter Property="HorizontalAlignment" Value="Stretch"/><Setter Property="MinHeight" Value="28"/><Setter Property="Padding" Value="8,3"/><Setter Property="Background" Value="#282A2E"/><Setter Property="CornerRadius" Value="3"/></Style>
+  <Style Selector="Border.panel"><Setter Property="BorderBrush" Value="#36383E"/><Setter Property="BorderThickness" Value="0,0,1,0"/></Style>
+  <Style Selector="Border.hud"><Setter Property="Background" Value="#E00C0D0E"/><Setter Property="CornerRadius" Value="2"/><Setter Property="Padding" Value="8,4"/></Style>
+ </Window.Styles>
+ <Grid RowDefinitions="64,*,26">
+  <Border Background="#17181B" BorderBrush="#37393F" BorderThickness="0,0,0,1" Padding="12,0">
+   <Grid ColumnDefinitions="Auto,*,Auto">
+    <StackPanel Orientation="Horizontal" Spacing="12" VerticalAlignment="Center">
+     <StackPanel VerticalAlignment="Center"><TextBlock Text="NIKON" FontWeight="Black" FontSize="17" LetterSpacing="3"/><TextBlock Classes="label" Text="RECIPE STUDIO" FontSize="8"/></StackPanel>
+     <Border BorderBrush="#424449" BorderThickness="1" CornerRadius="3" Background="#0C0D0F" Padding="10,4">
+      <StackPanel><TextBlock Classes="readout" Text="Z f  ·  C1–C9"/><TextBlock Classes="label" Text="LOCAL BANK" FontSize="8" Foreground="#B9A179"/></StackPanel>
+     </Border>
+    </StackPanel>
+    <WrapPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Margin="8,0,4,0">
+     <Button Name="LibraryButton" Content="Library"/><Button Name="PacksButton" Content="Collections"/><Button Name="AnalyzeButton" Content="Photo → Recipe"/>
+     <Button Name="DarkroomButton" Classes="warm" Content="Darkroom" ToolTip.Tip="Open Darkroom · Ctrl / ⌘ E"/>
+    </WrapPanel>
+    <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="5" VerticalAlignment="Center">
+     <Button Name="ScanButton" Content="Scan card"/><Button Name="RandomAll" Classes="warm" Content="Random 9"/><Button Name="SaveButton" Content="Save recipe"/>
+     <Button Name="OutputButton" Classes="primary" Content="Export NP3" ToolTip.Tip="Export a Picture Control for the Nikon Zf"/>
+    </StackPanel>
+   </Grid>
+  </Border>
+  <Grid Grid.Row="1" ColumnDefinitions="208,*">
+   <Border Classes="panel" Background="#101113">
+    <Grid RowDefinitions="Auto,*,Auto">
+     <StackPanel Margin="12,10,12,7" Spacing="4">
+      <Grid ColumnDefinitions="*,Auto"><TextBlock Classes="label" Text="CUSTOM DIAL" VerticalAlignment="Center"/><Button Name="NewButton" Grid.Column="1" Classes="mini" Content="+ New"/></Grid>
+      <TextBlock Classes="label" Text="BANK C1–C9" HorizontalAlignment="Center"/>
+      <local:Dial Name="BankDial" Height="117" Slots="True" Min="1" Max="9" AutomationProperties.Name="Select recipe slot"/>
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="2"><Button Name="PrevSlot" Classes="mini" Content="−"/><Button Name="NextSlot" Classes="mini" Content="+"/></StackPanel>
+     </StackPanel>
+     <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto"><StackPanel Name="SlotRows"/></ScrollViewer>
+     <StackPanel Grid.Row="2" Margin="12,6" Spacing="4"><TextBlock Classes="label" Text="VIEWFINDER"/><CheckBox Name="HudToggle" Content="Show settings overlay" IsChecked="True" MinHeight="24"/><CheckBox Name="CompareToggle" Content="Before / after" MinHeight="24"/></StackPanel>
+    </Grid>
+   </Border>
+   <Grid Grid.Column="1" RowDefinitions="*,Auto,Auto">
+    <Grid Name="Stage" Background="#090A0B" ClipToBounds="True">
+     <Grid Name="ImageFrame">
+      <Image Name="AdjustedImage" Stretch="Uniform" RenderOptions.BitmapInterpolationMode="HighQuality"/>
+      <Image Name="OriginalImage" Stretch="Uniform" RenderOptions.BitmapInterpolationMode="HighQuality" IsVisible="False"/>
+      <Border Name="Divider" Width="1" Background="#F1BD79" HorizontalAlignment="Left" VerticalAlignment="Top" IsVisible="False" IsHitTestVisible="False"/>
+     </Grid>
+     <Grid Margin="11" IsHitTestVisible="False">
+      <Border BorderBrush="#75767B" BorderThickness="1,1,0,0" Width="16" Height="16" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+      <Border BorderBrush="#75767B" BorderThickness="0,1,1,0" Width="16" Height="16" HorizontalAlignment="Right" VerticalAlignment="Top"/>
+      <Border BorderBrush="#75767B" BorderThickness="1,0,0,1" Width="16" Height="16" HorizontalAlignment="Left" VerticalAlignment="Bottom"/>
+      <Border BorderBrush="#75767B" BorderThickness="0,0,1,1" Width="16" Height="16" HorizontalAlignment="Right" VerticalAlignment="Bottom"/>
+     </Grid>
+     <Border Name="HudHead" Classes="hud" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="17,16" IsHitTestVisible="False">
+      <StackPanel Orientation="Horizontal" Spacing="8"><Border Background="#B84C36" Padding="5,0"><TextBlock Name="SlotTag" Classes="readout"/></Border><TextBlock Name="HudProfile" Classes="readout"/></StackPanel>
+     </Border>
+     <StackPanel HorizontalAlignment="Right" VerticalAlignment="Top" Margin="17,16" Orientation="Horizontal" Spacing="4"><Button Name="PhotoButton" Classes="mini" Content="Open photo…"/><Button Name="ZoomButton" Classes="mini" Content="Zoom"/><Button Name="HudButton" Classes="mini" Content="HUD"/></StackPanel>
+     <Border Name="HudFoot" Classes="hud" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,14" IsHitTestVisible="False"><TextBlock Name="CameraValues" Classes="readout"/></Border>
+     <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="17,14" Spacing="3"><Button Name="PrevPhoto" Classes="mini" Content="‹"/><Border Classes="hud" Padding="6,1"><TextBlock Name="PhotoNumber" Classes="readout" Text="1 / 3"/></Border><Button Name="NextPhoto" Classes="mini" Content="›"/></StackPanel>
+    </Grid>
+    <Border Grid.Row="1" Background="#1A1C1F" Padding="12,6" BorderBrush="#383940" BorderThickness="0,1">
+     <Grid ColumnDefinitions="Auto,*,Auto,Auto"><TextBlock Name="EditSlot" Classes="readout" VerticalAlignment="Center" Margin="0,0,8,0" Foreground="#F2B361"/>
+      <TextBox Grid.Column="1" Name="RecipeName" MaxWidth="350" MaxLength="64" HorizontalAlignment="Left" MinWidth="180" HorizontalContentAlignment="Left" MinHeight="28" FontWeight="SemiBold" Padding="8,3" Background="#0C0D0F" AutomationProperties.Name="Recipe name"/>
+      <Button Grid.Column="2" Name="RandomSlot" Classes="mini warm" Content="Random C1"/>
+      <TextBlock Grid.Column="3" Name="ImageName" Classes="label" Text="Pikolo Espresso Bar" VerticalAlignment="Center" MaxWidth="145" TextTrimming="CharacterEllipsis" Margin="8,0,0,0"/>
+     </Grid>
+    </Border>
+    <StackPanel Grid.Row="2" Name="Deck">
+     <StackPanel Name="DarkTools" IsVisible="False" Margin="10,4" Spacing="3">
+      <WrapPanel Orientation="Horizontal"><Button Name="FolderButton" Content="Open folder…"/><Button Name="JpegButton" Content="Export JPEG…"/><Button Name="BatchButton" Content="Batch…"/><ComboBox Name="MediaFilter" MinWidth="80"/><Button Name="ResetRecipe" Content="Reset"/></WrapPanel>
+      <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled" MaxHeight="69"><StackPanel Name="Filmstrip" Orientation="Horizontal" Spacing="4"/></ScrollViewer>
+     </StackPanel>
+     <Grid Name="CompareBar" IsVisible="False" ColumnDefinitions="Auto,*,Auto" Margin="14,0"><TextBlock Classes="label" Text="FULL RECIPE" VerticalAlignment="Center"/><Slider Name="Compare" Grid.Column="1" Minimum="0" Maximum="100" Value="50" Margin="12,0" AutomationProperties.Name="Comparison divider"/><TextBlock Grid.Column="2" Classes="label" Text="FULL ORIGINAL" VerticalAlignment="Center"/></Grid>
+     <ScrollViewer MaxHeight="275" VerticalScrollBarVisibility="Auto">
+      <Grid ColumnDefinitions="1.02*,1.14*,1.16*" MinHeight="253">
+       <Border Classes="panel" Padding="14,12"><StackPanel Spacing="6">
+        <TextBlock Classes="label" Text="PICTURE CONTROL"/><ComboBox Name="Profile" AutomationProperties.Name="Picture Control"/>
+        <TextBlock Classes="label" Text="ACTIVE D-LIGHTING" Margin="0,4,0,0"/><ComboBox Name="ADL" AutomationProperties.Name="Active D-Lighting"/>
+        <TextBlock Classes="label" Text="RECIPE SOURCE" Margin="0,5,0,0"/><TextBlock Name="Creator" TextWrapping="Wrap"/>
+        <TextBlock Classes="label" Text="OUTPUT"/><TextBlock Name="FormatLabel" Classes="readout" Foreground="#D8AB73"/><Button Name="CardButton" Classes="mini" Content="Zf settings card"/>
+       </StackPanel></Border>
+       <Border Grid.Column="1" Classes="panel" Padding="14,12"><StackPanel Spacing="5">
+        <TextBlock Classes="label" Text="WHITE BALANCE"/><ComboBox Name="Balance" AutomationProperties.Name="White balance"/>
+        <NumericUpDown Name="Temperature" Minimum="2500" Maximum="10000" Increment="50" FormatString="0 K" MinHeight="26" AutomationProperties.Name="Color temperature"/>
+        <Grid ColumnDefinitions="*,Auto"><TextBlock Classes="label" Text="WB SHIFT"/><TextBlock Name="ShiftValue" Grid.Column="1" Classes="readout" Foreground="#E5A34F"/></Grid>
+        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+         <local:BalancePad Name="Pad" Height="113" MaxWidth="148" HorizontalAlignment="Stretch" AutomationProperties.Name="WB Shift"/>
+         <Grid Grid.Column="1" VerticalAlignment="Center" ColumnDefinitions="23,24,23" RowDefinitions="23,24,23">
+          <local:LeverFace Grid.ColumnSpan="3" Grid.RowSpan="3" IsHitTestVisible="False"/>
+          <Button Name="PadUp" Grid.Column="1" Classes="lever" Content="▴" ToolTip.Tip="Magenta"/>
+          <Button Name="PadLeft" Grid.Row="1" Classes="lever" Content="‹" ToolTip.Tip="Blue"/>
+          <Button Name="ResetPad" Grid.Row="1" Grid.Column="1" Classes="lever" AutomationProperties.Name="Reset WB shift" ToolTip.Tip="Reset WB shift"/>
+          <Button Name="PadRight" Grid.Row="1" Grid.Column="2" Classes="lever" Content="›" ToolTip.Tip="Amber"/>
+          <Button Name="PadDown" Grid.Row="2" Grid.Column="1" Classes="lever" Content="▾" ToolTip.Tip="Green"/>
+         </Grid>
+        </Grid>
+       </StackPanel></Border>
+       <StackPanel Grid.Column="2" Margin="14,12" Spacing="6">
+        <Grid ColumnDefinitions="*,*">
+         <StackPanel Spacing="2"><TextBlock Classes="label" Text="CONTRAST" HorizontalAlignment="Center"/><local:Dial Name="ContrastDial" Height="88" AutomationProperties.Name="Contrast"/><StackPanel Orientation="Horizontal" Spacing="2" HorizontalAlignment="Center"><Button Name="ContrastMinus" Classes="mini" Content="−"/><Button Name="ContrastPlus" Classes="mini" Content="+"/></StackPanel></StackPanel>
+         <StackPanel Grid.Column="1" Spacing="2"><TextBlock Classes="label" Text="SATURATION" HorizontalAlignment="Center"/><local:Dial Name="SaturationDial" Height="88" AutomationProperties.Name="Saturation"/><StackPanel Orientation="Horizontal" Spacing="2" HorizontalAlignment="Center"><Button Name="SatMinus" Classes="mini" Content="−"/><Button Name="SatPlus" Classes="mini" Content="+"/></StackPanel></StackPanel>
+        </Grid>
+        <Border Height="1" Background="#383940" Margin="0,4"/>
+        <Grid ColumnDefinitions="*,Auto"><TextBlock Name="LastParam" Classes="label" Text="HUE"/><TextBlock Grid.Column="1" Name="HueValue" Classes="readout"/></Grid>
+        <Slider Name="HueSlider" Minimum="-3" Maximum="3" TickFrequency="1" IsSnapToTickEnabled="True" AutomationProperties.Name="Hue"/>
+        <TextBlock Name="CurveNote" FontSize="11" Foreground="#B8BAC1" TextWrapping="Wrap"/>
+        <Button Name="AdvancedButton" Classes="mini" Content="Color Blender / Grading…"/>
+       </StackPanel>
+      </Grid>
+     </ScrollViewer>
+    </StackPanel>
+   </Grid>
+  </Grid>
+  <Border Grid.Row="2" Background="#0C0D0E" BorderBrush="#36383E" BorderThickness="0,1,0,0" Padding="12,0">
+   <Grid ColumnDefinitions="*,Auto,Auto"><TextBlock Name="Status" Foreground="#AFB0B6" FontSize="11" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/><TextBlock Grid.Column="1" Classes="label" Text="SIMULATED SDR" VerticalAlignment="Center" Margin="10,0"/><Button Grid.Column="2" Name="UpdatesButton" Classes="mini" Content="Updates…"/></Grid>
+  </Border>
+ </Grid>
+</Window>

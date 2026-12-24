@@ -1,0 +1,2155 @@
+[
+  {
+    "key": "pc-d64de018e668077a",
+    "label": "BleachBypass_01a",
+    "author": "Nikon",
+    "source": "Color Grading/BleachBypass_01a.NP3"
+  },
+  {
+    "key": "pc-a639759c7de02cfe",
+    "label": "ClrMode_Bu_01a",
+    "author": "Nikon",
+    "source": "Color Grading/ClrMode_Bu_01a.NP3"
+  },
+  {
+    "key": "pc-daf827ed0397e2e1",
+    "label": "ClrMode_Bu_01b",
+    "author": "Nikon",
+    "source": "Color Grading/ClrMode_Bu_01b.NP3"
+  },
+  {
+    "key": "pc-5ef3dafc6885d39d",
+    "label": "ClrMode_Gn_01a",
+    "author": "Nikon",
+    "source": "Color Grading/ClrMode_Gn_01a.NP3"
+  },
+  {
+    "key": "pc-a1d2fe599c9acade",
+    "label": "ClrMode_Gn_01b",
+    "author": "Nikon",
+    "source": "Color Grading/ClrMode_Gn_01b.NP3"
+  },
+  {
+    "key": "pc-be85cf19cfb80eb9",
+    "label": "ClrMode_TealOr_01a",
+    "author": "Nikon",
+    "source": "Color Grading/ClrMode_TealOr_01a.NP3"
+  },
+  {
+    "key": "pc-63b44a6be0deefdb",
+    "label": "ClrMode_TealOr_01b",
+    "author": "Nikon",
+    "source": "Color Grading/ClrMode_TealOr_01b.NP3"
+  },
+  {
+    "key": "pc-6feef074d0631c00",
+    "label": "ClrMode_Ye_01a",
+    "author": "Nikon",
+    "source": "Color Grading/ClrMode_Ye_01a.NP3"
+  },
+  {
+    "key": "pc-0cfd5459d7aa19fb",
+    "label": "ClrMode_Ye_01b",
+    "author": "Nikon",
+    "source": "Color Grading/ClrMode_Ye_01b.NP3"
+  },
+  {
+    "key": "pc-29518e97e6f21412",
+    "label": "Negative_Bu_01a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_Bu_01a.NP3"
+  },
+  {
+    "key": "pc-840f0022af4956d1",
+    "label": "Negative_Bu_01b",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_Bu_01b.NP3"
+  },
+  {
+    "key": "pc-9fd8b977e9e5760f",
+    "label": "Negative_CyBu_01a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_CyBu_01a.NP3"
+  },
+  {
+    "key": "pc-35d4015bb8da511b",
+    "label": "Negative_CyBu_01b",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_CyBu_01b.NP3"
+  },
+  {
+    "key": "pc-49ad5a57c2303f73",
+    "label": "Negative_Cy_01a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_Cy_01a.NP3"
+  },
+  {
+    "key": "pc-18fb2a3d0cceeea1",
+    "label": "Negative_GnCy_01a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_GnCy_01a.NP3"
+  },
+  {
+    "key": "pc-b71ea011085eb948",
+    "label": "Negative_GnCy_01b",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_GnCy_01b.NP3"
+  },
+  {
+    "key": "pc-0d153ea30f22fcac",
+    "label": "Negative_RdCy_01a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_RdCy_01a.NP3"
+  },
+  {
+    "key": "pc-8ecd7478f0c4e898",
+    "label": "Negative_RdCy_01b",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_RdCy_01b.NP3"
+  },
+  {
+    "key": "pc-df02fc08c4bc0700",
+    "label": "Negative_T_01a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_T_01a.NP3"
+  },
+  {
+    "key": "pc-5346fb105e90491c",
+    "label": "Negative_T_01b",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_T_01b.NP3"
+  },
+  {
+    "key": "pc-4dfee0410c27dc37",
+    "label": "Negative_YeCy_01a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_YeCy_01a.NP3"
+  },
+  {
+    "key": "pc-97319e83787f91dd",
+    "label": "Negative_YeCy_02a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_YeCy_02a.NP3"
+  },
+  {
+    "key": "pc-0b215aae32973c89",
+    "label": "Negative_YeGn_01a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_YeGn_01a.NP3"
+  },
+  {
+    "key": "pc-d57ebc861a480613",
+    "label": "Negative_YeGn_01b",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_YeGn_01b.NP3"
+  },
+  {
+    "key": "pc-e111749a9abf3324",
+    "label": "Negative_Ye_01a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_Ye_01a.NP3"
+  },
+  {
+    "key": "pc-352e261371056436",
+    "label": "Negative_Ye_01b",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_Ye_01b.NP3"
+  },
+  {
+    "key": "pc-2aa6682835d5a10c",
+    "label": "Negative_Ye_02a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_Ye_02a.NP3"
+  },
+  {
+    "key": "pc-fa2d0ef7d008be41",
+    "label": "Negative_Ye_02b",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_Ye_02b.NP3"
+  },
+  {
+    "key": "pc-3e9250df2f40d99f",
+    "label": "Negative_Ye_03a",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_Ye_03a.NP3"
+  },
+  {
+    "key": "pc-9c082e48adb30409",
+    "label": "Negative_Ye_03b",
+    "author": "Nikon",
+    "source": "Color Grading/Negative_Ye_03b.NP3"
+  },
+  {
+    "key": "pc-ebaaf0af106c38be",
+    "label": "24Look_24Frames",
+    "author": "24Frames",
+    "source": "Nikon Creators/24Look_24Frames.NP3"
+  },
+  {
+    "key": "pc-e8750ff77a236683",
+    "label": "AirGreen_Gunji",
+    "author": "Gunji",
+    "source": "Nikon Creators/AirGreen_Gunji.NP3"
+  },
+  {
+    "key": "pc-afbee25d06e5bf88",
+    "label": "At Dusk_Woo",
+    "author": "Woo",
+    "source": "Nikon Creators/At Dusk_Woo.NP3"
+  },
+  {
+    "key": "pc-74824fd754990adf",
+    "label": "BleachBlue_Aparupa",
+    "author": "Aparupa",
+    "source": "Nikon Creators/BleachBlue_Aparupa.NP3"
+  },
+  {
+    "key": "pc-97ac746b1c47de89",
+    "label": "BlueHour_Luna",
+    "author": "Luna",
+    "source": "Nikon Creators/BlueHour_Luna.NP3"
+  },
+  {
+    "key": "pc-8ba7a29c629d5f4d",
+    "label": "BlueM_LUIZCLAS",
+    "author": "LUIZCLAS",
+    "source": "Nikon Creators/BlueM_LUIZCLAS.NP3"
+  },
+  {
+    "key": "pc-c75b23fa01cfe728",
+    "label": "BohoLook_EmilieH",
+    "author": "EmilieH",
+    "source": "Nikon Creators/BohoLook_EmilieH.NP3"
+  },
+  {
+    "key": "pc-16eeb407890ee48c",
+    "label": "BritFilmBW_Vincent",
+    "author": "Vincent",
+    "source": "Nikon Creators/BritFilmBW_Vincent.NP3"
+  },
+  {
+    "key": "pc-20f80e055fc77119",
+    "label": "CafeCat_yw",
+    "author": "yw",
+    "source": "Nikon Creators/CafeCat_yw.NP3"
+  },
+  {
+    "key": "pc-42fad565ee8fe317",
+    "label": "CallItLove_Faloo Mi",
+    "author": "Faloo Mi",
+    "source": "Nikon Creators/CallItLove_Faloo Mi.NP3"
+  },
+  {
+    "key": "pc-3f5933609459737c",
+    "label": "CalmBreeze_Dondre",
+    "author": "Dondre",
+    "source": "Nikon Creators/CalmBreeze_Dondre.NP3"
+  },
+  {
+    "key": "pc-7b742d5116d99dfa",
+    "label": "Catgrain_yw",
+    "author": "yw",
+    "source": "Nikon Creators/Catgrain_yw.NP3"
+  },
+  {
+    "key": "pc-37e2fffd5b874341",
+    "label": "CineAchromic",
+    "author": "Nikon Creators",
+    "source": "Nikon Creators/CineAchromic.NP3"
+  },
+  {
+    "key": "pc-63409e727a9c6f25",
+    "label": "CineBias-BB",
+    "author": "Nikon Creators",
+    "source": "Nikon Creators/CineBias-BB.NP3"
+  },
+  {
+    "key": "pc-42c9b350ee208cac",
+    "label": "CineBias-C",
+    "author": "Nikon Creators",
+    "source": "Nikon Creators/CineBias-C.NP3"
+  },
+  {
+    "key": "pc-603a60999b9b975d",
+    "label": "CineBias-CC",
+    "author": "Nikon Creators",
+    "source": "Nikon Creators/CineBias-CC.NP3"
+  },
+  {
+    "key": "pc-f0707d8676878452",
+    "label": "CineBias-T",
+    "author": "Nikon Creators",
+    "source": "Nikon Creators/CineBias-T.NP3"
+  },
+  {
+    "key": "pc-fa0777985224b635",
+    "label": "CineBias-TC",
+    "author": "Nikon Creators",
+    "source": "Nikon Creators/CineBias-TC.NP3"
+  },
+  {
+    "key": "pc-7125edb7387b5afb",
+    "label": "CineBias-WC",
+    "author": "Nikon Creators",
+    "source": "Nikon Creators/CineBias-WC.NP3"
+  },
+  {
+    "key": "pc-7c1588bdcc5f2b69",
+    "label": "CineBiasOffset",
+    "author": "Nikon Creators",
+    "source": "Nikon Creators/CineBiasOffset.NP3"
+  },
+  {
+    "key": "pc-f22553f89fddc37d",
+    "label": "CineBias_RED",
+    "author": "RED",
+    "source": "Nikon Creators/CineBias_RED.NP3"
+  },
+  {
+    "key": "pc-eef37d8d4738b782",
+    "label": "CineBlue_BrandonW",
+    "author": "BrandonW",
+    "source": "Nikon Creators/CineBlue_BrandonW.NP3"
+  },
+  {
+    "key": "pc-ab5e983b312e44f3",
+    "label": "CineM_LUIZCLAS",
+    "author": "LUIZCLAS",
+    "source": "Nikon Creators/CineM_LUIZCLAS.NP3"
+  },
+  {
+    "key": "pc-de9452a2ac9d8988",
+    "label": "CINENigRed_Fuji",
+    "author": "Fuji",
+    "source": "Nikon Creators/CINENigRed_Fuji.NP3"
+  },
+  {
+    "key": "pc-84905c94c2145b0d",
+    "label": "CloudyForest_Y2",
+    "author": "Y2",
+    "source": "Nikon Creators/CloudyForest_Y2.NP3"
+  },
+  {
+    "key": "pc-016862d694f32ca5",
+    "label": "ClrPortrait_TSakai",
+    "author": "TSakai",
+    "source": "Nikon Creators/ClrPortrait_TSakai.NP3"
+  },
+  {
+    "key": "pc-e3d33b2497a59324",
+    "label": "Coastal Glow_NM",
+    "author": "NM",
+    "source": "Nikon Creators/Coastal Glow_NM.NP3"
+  },
+  {
+    "key": "pc-a5a270be77bd85de",
+    "label": "ColorSplash_Gilmar",
+    "author": "Gilmar",
+    "source": "Nikon Creators/ColorSplash_Gilmar.NP3"
+  },
+  {
+    "key": "pc-e825147a0ba5b020",
+    "label": "CozyAutumn_Leno",
+    "author": "Leno",
+    "source": "Nikon Creators/CozyAutumn_Leno.NP3"
+  },
+  {
+    "key": "pc-e3ce58235c9ac70e",
+    "label": "CRYSClear_Eisuke",
+    "author": "Eisuke",
+    "source": "Nikon Creators/CRYSClear_Eisuke.NP3"
+  },
+  {
+    "key": "pc-bc7148418a49218a",
+    "label": "Cyanora_EyesOfBelga",
+    "author": "EyesOfBelga",
+    "source": "Nikon Creators/Cyanora_EyesOfBelga.NP3"
+  },
+  {
+    "key": "pc-f3375f66850e9b68",
+    "label": "DawnHues_Leno",
+    "author": "Leno",
+    "source": "Nikon Creators/DawnHues_Leno.NP3"
+  },
+  {
+    "key": "pc-aa1278b89d7e9d66",
+    "label": "DGFilmLook_DannyG",
+    "author": "DannyG",
+    "source": "Nikon Creators/DGFilmLook_DannyG.NP3"
+  },
+  {
+    "key": "pc-37f9c9a630bcc419",
+    "label": "EmotionalB&W_Wazika",
+    "author": "Wazika",
+    "source": "Nikon Creators/EmotionalB&W_Wazika.NP3"
+  },
+  {
+    "key": "pc-26f0ebbcf424e816",
+    "label": "EuroFilmBW_Vincent",
+    "author": "Vincent",
+    "source": "Nikon Creators/EuroFilmBW_Vincent.NP3"
+  },
+  {
+    "key": "pc-e28d7141eaffa869",
+    "label": "FadedBlue_Hinami",
+    "author": "Hinami",
+    "source": "Nikon Creators/FadedBlue_Hinami.NP3"
+  },
+  {
+    "key": "pc-73ab0ea6cec4848a",
+    "label": "Fern_IanHarland",
+    "author": "IanHarland",
+    "source": "Nikon Creators/Fern_IanHarland.NP3"
+  },
+  {
+    "key": "pc-b8671c705cb1f572",
+    "label": "Filmic_Fabio",
+    "author": "Fabio",
+    "source": "Nikon Creators/Filmic_Fabio.NP3"
+  },
+  {
+    "key": "pc-b347f3bcc12a2c2f",
+    "label": "FilmPop_Leno",
+    "author": "Leno",
+    "source": "Nikon Creators/FilmPop_Leno.NP3"
+  },
+  {
+    "key": "pc-c7db1ee464017f8d",
+    "label": "GlowUp_Preston",
+    "author": "Preston",
+    "source": "Nikon Creators/GlowUp_Preston.NP3"
+  },
+  {
+    "key": "pc-d43daa0290d9d18d",
+    "label": "Glow_IanHarland",
+    "author": "IanHarland",
+    "source": "Nikon Creators/Glow_IanHarland.NP3"
+  },
+  {
+    "key": "pc-febd9a3abdde8bab",
+    "label": "GoldenBrownSiinapse",
+    "author": "Nikon Creators",
+    "source": "Nikon Creators/GoldenBrownSiinapse.NP3"
+  },
+  {
+    "key": "pc-11cdd768e5b9826e",
+    "label": "GoldenDusk_EmilieH",
+    "author": "EmilieH",
+    "source": "Nikon Creators/GoldenDusk_EmilieH.NP3"
+  },
+  {
+    "key": "pc-34dbec500bccabd8",
+    "label": "GoldenHourGlow_DAnn",
+    "author": "DAnn",
+    "source": "Nikon Creators/GoldenHourGlow_DAnn.NP3"
+  },
+  {
+    "key": "pc-441318ffcfbd8a5a",
+    "label": "Golden_Grid_LKJ",
+    "author": "Grid_LKJ",
+    "source": "Nikon Creators/Golden_Grid_LKJ.NP3"
+  },
+  {
+    "key": "pc-a4b8c0cbeffcfd3c",
+    "label": "Green Soul_Wong",
+    "author": "Wong",
+    "source": "Nikon Creators/Green Soul_Wong.NP3"
+  },
+  {
+    "key": "pc-baa3d5cfe1c391b7",
+    "label": "HazyMemories_Julia",
+    "author": "Julia",
+    "source": "Nikon Creators/HazyMemories_Julia.NP3"
+  },
+  {
+    "key": "pc-137bd9998a284530",
+    "label": "Heartwarming_YoheiS",
+    "author": "YoheiS",
+    "source": "Nikon Creators/Heartwarming_YoheiS.NP3"
+  },
+  {
+    "key": "pc-08444c027e44f3a3",
+    "label": "Hidamari_Haruka",
+    "author": "Haruka",
+    "source": "Nikon Creators/Hidamari_Haruka.NP3"
+  },
+  {
+    "key": "pc-ee20588020efd14d",
+    "label": "HKReminisce_Hiuman",
+    "author": "Hiuman",
+    "source": "Nikon Creators/HKReminisce_Hiuman.NP3"
+  },
+  {
+    "key": "pc-ca7cecbc7e0fab8b",
+    "label": "HoneyTale_MASAYA",
+    "author": "MASAYA",
+    "source": "Nikon Creators/HoneyTale_MASAYA.NP3"
+  },
+  {
+    "key": "pc-fba18c95076cd1cb",
+    "label": "Honey_IanHarland",
+    "author": "IanHarland",
+    "source": "Nikon Creators/Honey_IanHarland.NP3"
+  },
+  {
+    "key": "pc-1ed3755105b05889",
+    "label": "HT Harmony_HanaaT",
+    "author": "HanaaT",
+    "source": "Nikon Creators/HT Harmony_HanaaT.NP3"
+  },
+  {
+    "key": "pc-5c47e9adcc5e71de",
+    "label": "IndoorHarmony_Julia",
+    "author": "Julia",
+    "source": "Nikon Creators/IndoorHarmony_Julia.NP3"
+  },
+  {
+    "key": "pc-fffdfaaf1e08c3d1",
+    "label": "Japanesque_Arashida",
+    "author": "Arashida",
+    "source": "Nikon Creators/Japanesque_Arashida.NP3"
+  },
+  {
+    "key": "pc-20e5b66525dd3e51",
+    "label": "Kota-Green_TAKASU",
+    "author": "TAKASU",
+    "source": "Nikon Creators/Kota-Green_TAKASU.NP3"
+  },
+  {
+    "key": "pc-cfbb999aac77d26d",
+    "label": "MatteBlueGray_tanco",
+    "author": "tanco",
+    "source": "Nikon Creators/MatteBlueGray_tanco.NP3"
+  },
+  {
+    "key": "pc-f47d110c45ebe886",
+    "label": "MNightBlush_Preston",
+    "author": "Preston",
+    "source": "Nikon Creators/MNightBlush_Preston.NP3"
+  },
+  {
+    "key": "pc-7fdf49d504e27d40",
+    "label": "MoistureGn_HirokiN",
+    "author": "HirokiN",
+    "source": "Nikon Creators/MoistureGn_HirokiN.NP3"
+  },
+  {
+    "key": "pc-58b9f911cc456bdf",
+    "label": "MoodyGr_BrittanyK",
+    "author": "BrittanyK",
+    "source": "Nikon Creators/MoodyGr_BrittanyK.NP3"
+  },
+  {
+    "key": "pc-19567b90d1f5071e",
+    "label": "MoodyShadows_Gilmar",
+    "author": "Gilmar",
+    "source": "Nikon Creators/MoodyShadows_Gilmar.NP3"
+  },
+  {
+    "key": "pc-ab99f7980ef1f5c2",
+    "label": "MOSS_Nagisa",
+    "author": "Nagisa",
+    "source": "Nikon Creators/MOSS_Nagisa.NP3"
+  },
+  {
+    "key": "pc-726e91e3a5772087",
+    "label": "MovieG&O_InstantF",
+    "author": "InstantF",
+    "source": "Nikon Creators/MovieG&O_InstantF.NP3"
+  },
+  {
+    "key": "pc-74f4b6364136fd45",
+    "label": "MV Green Orange_Woo",
+    "author": "Woo",
+    "source": "Nikon Creators/MV Green Orange_Woo.NP3"
+  },
+  {
+    "key": "pc-61b8995f9cd6147f",
+    "label": "Nature_Links",
+    "author": "Links",
+    "source": "Nikon Creators/Nature_Links.NP3"
+  },
+  {
+    "key": "pc-07eb687b2733fb3c",
+    "label": "NeonGlow_BrandonW",
+    "author": "BrandonW",
+    "source": "Nikon Creators/NeonGlow_BrandonW.NP3"
+  },
+  {
+    "key": "pc-ea64bd8fc99587ba",
+    "label": "NightsLike_Dondre",
+    "author": "Dondre",
+    "source": "Nikon Creators/NightsLike_Dondre.NP3"
+  },
+  {
+    "key": "pc-589d588c8330d176",
+    "label": "PainterlyLight_DAnn",
+    "author": "DAnn",
+    "source": "Nikon Creators/PainterlyLight_DAnn.NP3"
+  },
+  {
+    "key": "pc-fd67e4721ef755b9",
+    "label": "Pale Tale_Yuri",
+    "author": "Yuri",
+    "source": "Nikon Creators/Pale Tale_Yuri.NP3"
+  },
+  {
+    "key": "pc-5ed397e3a1e8be2b",
+    "label": "PastelNos_TSakai",
+    "author": "TSakai",
+    "source": "Nikon Creators/PastelNos_TSakai.NP3"
+  },
+  {
+    "key": "pc-a4d48ce3b720b3de",
+    "label": "Pastelpink_Yuki",
+    "author": "Yuki",
+    "source": "Nikon Creators/Pastelpink_Yuki.NP3"
+  },
+  {
+    "key": "pc-f238aa59f9677e51",
+    "label": "PinkWater_HYEYA",
+    "author": "HYEYA",
+    "source": "Nikon Creators/PinkWater_HYEYA.NP3"
+  },
+  {
+    "key": "pc-3744fa4f28220eec",
+    "label": "PrimaryPop_Gilmar",
+    "author": "Gilmar",
+    "source": "Nikon Creators/PrimaryPop_Gilmar.NP3"
+  },
+  {
+    "key": "pc-1e3a3a15611f5329",
+    "label": "PurpleM_LUIZCLAS",
+    "author": "LUIZCLAS",
+    "source": "Nikon Creators/PurpleM_LUIZCLAS.NP3"
+  },
+  {
+    "key": "pc-54ec29d9398244df",
+    "label": "QUIET_Nagisa",
+    "author": "Nagisa",
+    "source": "Nikon Creators/QUIET_Nagisa.NP3"
+  },
+  {
+    "key": "pc-ec95fccefddd0f89",
+    "label": "RedM_LUIZCLAS",
+    "author": "LUIZCLAS",
+    "source": "Nikon Creators/RedM_LUIZCLAS.NP3"
+  },
+  {
+    "key": "pc-9aec229a1ce9809e",
+    "label": "RoseOldFilm_hinano",
+    "author": "hinano",
+    "source": "Nikon Creators/RoseOldFilm_hinano.NP3"
+  },
+  {
+    "key": "pc-88f9803995e19d0d",
+    "label": "SetouchiBlue_Noci",
+    "author": "Noci",
+    "source": "Nikon Creators/SetouchiBlue_Noci.NP3"
+  },
+  {
+    "key": "pc-af7eaa38ea39b4aa",
+    "label": "ShadeFall_BrittanyK",
+    "author": "BrittanyK",
+    "source": "Nikon Creators/ShadeFall_BrittanyK.NP3"
+  },
+  {
+    "key": "pc-8ffb4a360a734c45",
+    "label": "SkyMistFilm_hinano",
+    "author": "hinano",
+    "source": "Nikon Creators/SkyMistFilm_hinano.NP3"
+  },
+  {
+    "key": "pc-7883be2d0b6afd90",
+    "label": "Soft Vivid_Vijay",
+    "author": "Vijay",
+    "source": "Nikon Creators/Soft Vivid_Vijay.NP3"
+  },
+  {
+    "key": "pc-8543d9290c0c55ec",
+    "label": "SoftFilm_Leno",
+    "author": "Leno",
+    "source": "Nikon Creators/SoftFilm_Leno.NP3"
+  },
+  {
+    "key": "pc-de708a7b5a149ce6",
+    "label": "SoftGlow_Harpreet",
+    "author": "Harpreet",
+    "source": "Nikon Creators/SoftGlow_Harpreet.NP3"
+  },
+  {
+    "key": "pc-f3d5b4d95291f5e0",
+    "label": "SummerShine_Dondre",
+    "author": "Dondre",
+    "source": "Nikon Creators/SummerShine_Dondre.NP3"
+  },
+  {
+    "key": "pc-3dfe35e0e6fb7346",
+    "label": "Summertime_Zerletti",
+    "author": "Zerletti",
+    "source": "Nikon Creators/Summertime_Zerletti.NP3"
+  },
+  {
+    "key": "pc-3b2f33b7e65ddd8b",
+    "label": "SunkissedCool_Julia",
+    "author": "Julia",
+    "source": "Nikon Creators/SunkissedCool_Julia.NP3"
+  },
+  {
+    "key": "pc-ca4a95f0cfa42dff",
+    "label": "SunkissedWarm_Julia",
+    "author": "Julia",
+    "source": "Nikon Creators/SunkissedWarm_Julia.NP3"
+  },
+  {
+    "key": "pc-33bed8facdd92362",
+    "label": "SunlightHappy_DAnn",
+    "author": "DAnn",
+    "source": "Nikon Creators/SunlightHappy_DAnn.NP3"
+  },
+  {
+    "key": "pc-4d67f8b69477e530",
+    "label": "SunsetFilm_JKBoy",
+    "author": "JKBoy",
+    "source": "Nikon Creators/SunsetFilm_JKBoy.NP3"
+  },
+  {
+    "key": "pc-d76d46c233ee10b6",
+    "label": "SunsetGlow_Mikan",
+    "author": "Mikan",
+    "source": "Nikon Creators/SunsetGlow_Mikan.NP3"
+  },
+  {
+    "key": "pc-af30b286f9ac16a2",
+    "label": "SunsetReset_Baek",
+    "author": "Baek",
+    "source": "Nikon Creators/SunsetReset_Baek.NP3"
+  },
+  {
+    "key": "pc-6793c40748332691",
+    "label": "T&O_BrandonW",
+    "author": "BrandonW",
+    "source": "Nikon Creators/T&O_BrandonW.NP3"
+  },
+  {
+    "key": "pc-ca242f7e1596ccc9",
+    "label": "TenderClear_FukaK",
+    "author": "FukaK",
+    "source": "Nikon Creators/TenderClear_FukaK.NP3"
+  },
+  {
+    "key": "pc-b2ae12427144e861",
+    "label": "TexturedDocmntry_MS",
+    "author": "MS",
+    "source": "Nikon Creators/TexturedDocmntry_MS.NP3"
+  },
+  {
+    "key": "pc-cec9a1a21f967038",
+    "label": "Turquoise_Blue_Yuki",
+    "author": "Blue_Yuki",
+    "source": "Nikon Creators/Turquoise_Blue_Yuki.NP3"
+  },
+  {
+    "key": "pc-ac3c5d532491a00f",
+    "label": "USAFilmBW_Vincent",
+    "author": "Vincent",
+    "source": "Nikon Creators/USAFilmBW_Vincent.NP3"
+  },
+  {
+    "key": "pc-5967e887ce1376fe",
+    "label": "Vibrant_Lamoureux",
+    "author": "Lamoureux",
+    "source": "Nikon Creators/Vibrant_Lamoureux.NP3"
+  },
+  {
+    "key": "pc-38f78b9992d7ab12",
+    "label": "VintageA_BrittanyK",
+    "author": "BrittanyK",
+    "source": "Nikon Creators/VintageA_BrittanyK.NP3"
+  },
+  {
+    "key": "pc-d5d9368266814589",
+    "label": "VINTAGEFla_Fuji",
+    "author": "Fuji",
+    "source": "Nikon Creators/VINTAGEFla_Fuji.NP3"
+  },
+  {
+    "key": "pc-fc2f2eedb70cc516",
+    "label": "VintageM_TSakai",
+    "author": "TSakai",
+    "source": "Nikon Creators/VintageM_TSakai.NP3"
+  },
+  {
+    "key": "pc-8098ecfac6b83c9d",
+    "label": "VINTAGEPort_Fuji",
+    "author": "Fuji",
+    "source": "Nikon Creators/VINTAGEPort_Fuji.NP3"
+  },
+  {
+    "key": "pc-82e334b74a16a8f3",
+    "label": "VintageTouch_Amy",
+    "author": "Amy",
+    "source": "Nikon Creators/VintageTouch_Amy.NP3"
+  },
+  {
+    "key": "pc-fb546ff2e80ce046",
+    "label": "VintageVibe_Preston",
+    "author": "Preston",
+    "source": "Nikon Creators/VintageVibe_Preston.NP3"
+  },
+  {
+    "key": "pc-10728e7f081f28ad",
+    "label": "VINTAGE_FILM_Ludwig",
+    "author": "FILM_Ludwig",
+    "source": "Nikon Creators/VINTAGE_FILM_Ludwig.NP3"
+  },
+  {
+    "key": "pc-448299b52677b06a",
+    "label": "VitalityFilm_Pmango",
+    "author": "Pmango",
+    "source": "Nikon Creators/VitalityFilm_Pmango.NP3"
+  },
+  {
+    "key": "pc-ce104928a4ee2445",
+    "label": "Warm Street_Ben",
+    "author": "Ben",
+    "source": "Nikon Creators/Warm Street_Ben.NP3"
+  },
+  {
+    "key": "pc-6a2e78d6ec9efaff",
+    "label": "WarmDimLight_Luna",
+    "author": "Luna",
+    "source": "Nikon Creators/WarmDimLight_Luna.NP3"
+  },
+  {
+    "key": "pc-97c9d5c910e51555",
+    "label": "WarmPortrait_Y2",
+    "author": "Y2",
+    "source": "Nikon Creators/WarmPortrait_Y2.NP3"
+  },
+  {
+    "key": "pc-caad7473f66b5e3b",
+    "label": "WarmtonedPtt_Wazika",
+    "author": "Wazika",
+    "source": "Nikon Creators/WarmtonedPtt_Wazika.NP3"
+  },
+  {
+    "key": "pc-8fc49064e5b790f5",
+    "label": "Winter Hues_Eeva",
+    "author": "Eeva",
+    "source": "Nikon Creators/Winter Hues_Eeva.NP3"
+  },
+  {
+    "key": "pc-422a9f283ff4c228",
+    "label": "Yuragi_Hinami",
+    "author": "Hinami",
+    "source": "Nikon Creators/Yuragi_Hinami.NP3"
+  },
+  {
+    "key": "pc-1a494d1760c3c4ad",
+    "label": "ArmitageKPortra800",
+    "author": "Alex Armitage",
+    "source": "Third Party Creators/Alex Armitage/ArmitageKPortra800.NP3"
+  },
+  {
+    "key": "pc-07170b36039862c7",
+    "label": "400VC v7",
+    "author": "Andy Smith",
+    "source": "Third Party Creators/Andy Smith/400VC.NP3"
+  },
+  {
+    "key": "pc-c6af3d8d40d9a94f",
+    "label": "EGGLE v6",
+    "author": "Andy Smith",
+    "source": "Third Party Creators/Andy Smith/EGGLE.NP3"
+  },
+  {
+    "key": "pc-574a5c077f3d5df2",
+    "label": "KNATURAL COOL",
+    "author": "Andy Smith",
+    "source": "Third Party Creators/Andy Smith/KNATURAL COOL.NP3"
+  },
+  {
+    "key": "pc-e6ef283a596bd7c4",
+    "label": "Kodak Natural v6",
+    "author": "Andy Smith",
+    "source": "Third Party Creators/Andy Smith/KNATURAL.NP3"
+  },
+  {
+    "key": "pc-9a0003ed56362d9b",
+    "label": "OVEREXPOSURE v2",
+    "author": "Andy Smith",
+    "source": "Third Party Creators/Andy Smith/OVEREXPOSEME Pastels.NP3"
+  },
+  {
+    "key": "pc-4e675b6a7f37c05a",
+    "label": "Chromia",
+    "author": "Blair Maynes",
+    "source": "Third Party Creators/Blair Maynes/Chromia.NP3"
+  },
+  {
+    "key": "pc-a78098538d412ce2",
+    "label": "Civic",
+    "author": "Blair Maynes",
+    "source": "Third Party Creators/Blair Maynes/Civic.NP3"
+  },
+  {
+    "key": "pc-fb6e113c38169d80",
+    "label": "Flagstone",
+    "author": "Blair Maynes",
+    "source": "Third Party Creators/Blair Maynes/Flagstone.NP3"
+  },
+  {
+    "key": "pc-4e5ecbba2755c580",
+    "label": "FILMICBW",
+    "author": "Filmstill",
+    "source": "Third Party Creators/Filmstill/FILMICBW.NP3"
+  },
+  {
+    "key": "pc-7b038e42a744f0e0",
+    "label": "FilmstilGoldPurples",
+    "author": "Filmstill",
+    "source": "Third Party Creators/Filmstill/FilmstilGoldmatic.NP3"
+  },
+  {
+    "key": "pc-3ea9d0668e701fe1",
+    "label": "Filmstill's ARTE",
+    "author": "Filmstill",
+    "source": "Third Party Creators/Filmstill/Filmstill's ARTE B&W.NP3"
+  },
+  {
+    "key": "pc-7cf1f14368eb2143",
+    "label": "FIlmstill's NostNeg",
+    "author": "Filmstill",
+    "source": "Third Party Creators/Filmstill/FIlmstill's Nostalgic Negative.NP3"
+  },
+  {
+    "key": "pc-ef6fbf0e68a60e43",
+    "label": "FILMSTILLFilmic",
+    "author": "Filmstill",
+    "source": "Third Party Creators/Filmstill/FILMSTILLFilmic.NP3"
+  },
+  {
+    "key": "pc-53420aad2ab272c5",
+    "label": "KOLORA PUSHED",
+    "author": "Filmstill",
+    "source": "Third Party Creators/Filmstill/KOLORA PUSHED.NP3"
+  },
+  {
+    "key": "pc-65b87d642ebeb927",
+    "label": "KOLORA",
+    "author": "Filmstill",
+    "source": "Third Party Creators/Filmstill/KOLORA.NP3"
+  },
+  {
+    "key": "pc-ee80faf43db09f37",
+    "label": "JPortra",
+    "author": "J. Alejandre",
+    "source": "Third Party Creators/J. Alejandre/JPortra.NP3"
+  },
+  {
+    "key": "pc-0b23e7347ea191b9",
+    "label": "JPortra.1Hi",
+    "author": "J. Alejandre",
+    "source": "Third Party Creators/J. Alejandre/JPortraHi.NP3"
+  },
+  {
+    "key": "pc-c081529aebcb95ab",
+    "label": "RetroDigitalFilm1.2",
+    "author": "J. Alejandre",
+    "source": "Third Party Creators/J. Alejandre/RetroDigitalFilm1.2.NP3"
+  },
+  {
+    "key": "pc-2e8295b4e9740150",
+    "label": "Serna Cinema",
+    "author": "J. Alejandre",
+    "source": "Third Party Creators/J. Alejandre/Serna Cinema.NP3"
+  },
+  {
+    "key": "pc-69e254811bb7434a",
+    "label": "MGA AcrosLike FC",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon B&W Recipes/MGA AcrosLike FC.NP3"
+  },
+  {
+    "key": "pc-f5d9fde9c7c7c18e",
+    "label": "MGA BW Portrait FC",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon B&W Recipes/MGA BW Portrait FC.NP3"
+  },
+  {
+    "key": "pc-0dc749c904ad073f",
+    "label": "MGA HCM-Street",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon B&W Recipes/MGA HCM-Street.NP3"
+  },
+  {
+    "key": "pc-b257a33ec6b90ec4",
+    "label": "MGA In-An-InstantBW",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon B&W Recipes/MGA In-An-InstantBW.NP3"
+  },
+  {
+    "key": "pc-119e2b94d1005abd",
+    "label": "MGA LeicaMono FC",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon B&W Recipes/MGA LeicaMono FC.NP3"
+  },
+  {
+    "key": "pc-b1edf9a952ad8dbb",
+    "label": "MGA MonoFilmic FC",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon B&W Recipes/MGA MonoFilmic FC.NP3"
+  },
+  {
+    "key": "pc-e66c1557ce6206ed",
+    "label": "MGA TriX",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon B&W Recipes/MGA TriX.NP3"
+  },
+  {
+    "key": "pc-d2bb2b932d5dcd55",
+    "label": "MGA Everyday Chrome",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Everyday Chrome.NP3"
+  },
+  {
+    "key": "pc-50f6e451fac5d803",
+    "label": "MGA EverydayChromeW",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA EverydayChromeW.NP3"
+  },
+  {
+    "key": "pc-80a158a10c93e29b",
+    "label": "MGA Futurist FC*",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Futurist FC.NP3"
+  },
+  {
+    "key": "pc-55690018c28a56b7",
+    "label": "MGA In-An-Instant",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA In-An-Instant.NP3"
+  },
+  {
+    "key": "pc-31ffe533daaf62ab",
+    "label": "MGA Klassic Khrome",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Klassic Khrome.NP3"
+  },
+  {
+    "key": "pc-294fd35066da4b0b",
+    "label": "MGA Kodachrome 2025",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Kodachrome 2025.NP3"
+  },
+  {
+    "key": "pc-794ff16e93636cb0",
+    "label": "MGA Natural FC*",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Natural FC.NP3"
+  },
+  {
+    "key": "pc-648b76db35910194",
+    "label": "MGA Nostalgic FC",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Nostalgic FC.NP3"
+  },
+  {
+    "key": "pc-50808b3a4c024718",
+    "label": "MGA Nostalgic Past",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Nostalgic Past.NP3"
+  },
+  {
+    "key": "pc-2c5d1f355f7264ad",
+    "label": "MGA OldFilmish FC*",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA OldFilmish FC.NP3"
+  },
+  {
+    "key": "pc-06445c3f1e48bc34",
+    "label": "MGA Paintry FC*",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Paintry FC.NP3"
+  },
+  {
+    "key": "pc-427136fda08cdf38",
+    "label": "MGA Portra-Fade FC",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Portra-Fade FC.NP3"
+  },
+  {
+    "key": "pc-7eea798b9a87a5af",
+    "label": "MGA Portra-Ish FC*",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Portra-Ish FC.NP3"
+  },
+  {
+    "key": "pc-dbcb1e373910def1",
+    "label": "MGA Retrofy 2",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Retrofy 2.NP3"
+  },
+  {
+    "key": "pc-85ecc76b0a4e546c",
+    "label": "MGA Retrofy",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Retrofy.NP3"
+  },
+  {
+    "key": "pc-fdd1935c1b937e9e",
+    "label": "MGA Sandstorm",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Sandstorm.NP3"
+  },
+  {
+    "key": "pc-ffc373271890dd6f",
+    "label": "MGA Slide 2",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Slide 2.NP3"
+  },
+  {
+    "key": "pc-bfc1aeed642829cc",
+    "label": "MGA Slide",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Slide.NP3"
+  },
+  {
+    "key": "pc-5033d1628c7e7c34",
+    "label": "MGA Summer Memories",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA Summer Memories.NP3"
+  },
+  {
+    "key": "pc-b82ffc0c096e39f4",
+    "label": "MGA WEZZY",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Colour Recipes/MGA WEZZY.NP3"
+  },
+  {
+    "key": "pc-b514d6f5dcc9e994",
+    "label": "Premium Koda2025",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Premium Recipes/Premium Koda2025.NP3"
+  },
+  {
+    "key": "pc-8c3ddbd4505c9d44",
+    "label": "Premium Monochrome",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Premium Recipes/Premium Monochrome.NP3"
+  },
+  {
+    "key": "pc-429e825ef81d225a",
+    "label": "Premium Negative",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Premium Recipes/Premium Negative.NP3"
+  },
+  {
+    "key": "pc-a520b7c2116cb534",
+    "label": "Premium Nostalgic",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Premium Recipes/Premium Nostalgic.NP3"
+  },
+  {
+    "key": "pc-4b65b782b4ede75c",
+    "label": "Premium Standard V2",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Premium Recipes/Premium Standard V2.NP3"
+  },
+  {
+    "key": "pc-9bbf73a515910993",
+    "label": "Premium Standard",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Premium Recipes/Premium Standard.NP3"
+  },
+  {
+    "key": "pc-6b834b62c335ecbe",
+    "label": "Premium Vivid Norm",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Premium Recipes/Premium Vivid Norm.NP3"
+  },
+  {
+    "key": "pc-3cfa3b8b4d5aaca9",
+    "label": "Premium Vivid Punch",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Premium Recipes/Premium Vivid Punch.NP3"
+  },
+  {
+    "key": "pc-933ef72c38aa8b68",
+    "label": "PremiumCinema Green",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Premium Recipes/PremiumCinema Green.NP3"
+  },
+  {
+    "key": "pc-48cfccd718726bf9",
+    "label": "Wedding V1 Colour",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Premium Recipes/Wedding V1 Colour.NP3"
+  },
+  {
+    "key": "pc-2d02b50883f0ac72",
+    "label": "Pop! (Blue)",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Special Recipes/MGA Pop! (Blue).NP3"
+  },
+  {
+    "key": "pc-c8e386881f1657e0",
+    "label": "Pop! (Green)",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Special Recipes/MGA Pop! (Green).NP3"
+  },
+  {
+    "key": "pc-5f68df2da11505fd",
+    "label": "MGA Pop! (Red)",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Special Recipes/MGA Pop! (Red).NP3"
+  },
+  {
+    "key": "pc-d66a2c87c88a1ad8",
+    "label": "MGA Standard MovieT",
+    "author": "Mark G Adams",
+    "source": "Third Party Creators/Mark G Adams/Nikon Special Recipes/MGA Standard MovieT.NP3"
+  },
+  {
+    "key": "pc-90e8591158c23c00",
+    "label": "B-7 rossandhisjpegs",
+    "author": "Ross And His JPEGs",
+    "source": "Third Party Creators/Ross And His JPEGs/B-7+rossandhisjpegs.NP3"
+  },
+  {
+    "key": "pc-dd0b039e38141cae",
+    "label": "H-1 rossandhisjpegs",
+    "author": "Ross And His JPEGs",
+    "source": "Third Party Creators/Ross And His JPEGs/H-1+rossandhisjpegs.NP3"
+  },
+  {
+    "key": "pc-e19327df046b7913",
+    "label": "N-3 rossandhisjpegs",
+    "author": "Ross And His JPEGs",
+    "source": "Third Party Creators/Ross And His JPEGs/N-3+rossandhisjpegs.NP3"
+  },
+  {
+    "key": "pc-bcbf80c91769c14a",
+    "label": "Scott's Gold 200",
+    "author": "Scott Tucker",
+    "source": "Third Party Creators/Scott Tucker/Scott's Gold 200.NP3"
+  },
+  {
+    "key": "pc-413c77830dd1d13d",
+    "label": "Ilford 400 MID",
+    "author": "Scott Tucker",
+    "source": "Third Party Creators/Scott Tucker/Scott's Ilford 400 MID.NP3"
+  },
+  {
+    "key": "pc-9dabea0e47dc0508",
+    "label": "Ilford 400",
+    "author": "Scott Tucker",
+    "source": "Third Party Creators/Scott Tucker/Scott's Ilford 400.NP3"
+  },
+  {
+    "key": "pc-f4b7e2c80c10fb76",
+    "label": "Scott's Leiter CLR",
+    "author": "Scott Tucker",
+    "source": "Third Party Creators/Scott Tucker/Scott's Leiter CLR.NP3"
+  },
+  {
+    "key": "pc-2f3c76e6f3e4117a",
+    "label": "Scott's Leiter",
+    "author": "Scott Tucker",
+    "source": "Third Party Creators/Scott Tucker/Scott's Leiter.NP3"
+  },
+  {
+    "key": "pc-8d125d9cf73c20e9",
+    "label": "Vintage Film HI",
+    "author": "Scott Tucker",
+    "source": "Third Party Creators/Scott Tucker/Scott's Vintage Film HI.NP3"
+  },
+  {
+    "key": "pc-b42e811486a60ba4",
+    "label": "Vintage Film",
+    "author": "Scott Tucker",
+    "source": "Third Party Creators/Scott Tucker/Scott's Vintage Film.NP3"
+  },
+  {
+    "key": "pc-2c82c5faf4858be2",
+    "label": "Agfa Optima",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Agfa-Optima-4.NP3"
+  },
+  {
+    "key": "pc-06b7d1dade7948d4",
+    "label": "Agfa RSX II",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Agfa-RSX-II-1.NP3"
+  },
+  {
+    "key": "pc-b2dece772f55b16d",
+    "label": "Agfa Ultra",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Agfa-Ultra.NP3"
+  },
+  {
+    "key": "pc-cfeab944cfdd6009",
+    "label": "Agfa XPS 160",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Agfa-XPS-160-4.NP3"
+  },
+  {
+    "key": "pc-b20905f05f38346e",
+    "label": "Agfachrome Expired",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Agfachrome-Expired.NP3"
+  },
+  {
+    "key": "pc-97a55538f41aeb39",
+    "label": "Cinematic Film 250D",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Cinematic-Film-250D-1.NP3"
+  },
+  {
+    "key": "pc-bfb635a68765028e",
+    "label": "Downshift",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Downshift.NP3"
+  },
+  {
+    "key": "pc-c313be363adb66ae",
+    "label": "Fujicolor S",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Fujicolor-S.NP3"
+  },
+  {
+    "key": "pc-38550af237e3044e",
+    "label": "Hawthorn (DY)",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Hawthorn.NP3"
+  },
+  {
+    "key": "pc-678a537f8645e373",
+    "label": "Juniper (DY)",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Juniper.NP3"
+  },
+  {
+    "key": "pc-e2bf7151a85ac9c4",
+    "label": "Kodacolor S",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Kodacolor-S.NP3"
+  },
+  {
+    "key": "pc-e3be6906d8bdabe6",
+    "label": "LUX Brass",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/LUX-Brass.NP3"
+  },
+  {
+    "key": "pc-0a6904737421896b",
+    "label": "LUX Chrome",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/LUX-Chrome.NP3"
+  },
+  {
+    "key": "pc-600aa66dd5982f1e",
+    "label": "LUX Eternal",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/LUX-Eternal.NP3"
+  },
+  {
+    "key": "pc-18b1e07fe2546d3e",
+    "label": "Modern Chrome Hi",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Modern-Chrome-Hi.NP3"
+  },
+  {
+    "key": "pc-85aa3a517aedfe04",
+    "label": "Modern Chrome Lo",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Modern-Chrome-Lo.NP3"
+  },
+  {
+    "key": "pc-f19953d6b42f8991",
+    "label": "Modern Chrome Std",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Modern-Chrome-Std.NP3"
+  },
+  {
+    "key": "pc-ce2415676c43e32b",
+    "label": "Modern Kodachrome",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Modern-Kodachrome.NP3"
+  },
+  {
+    "key": "pc-5737f9847508cb30",
+    "label": "PRO400H Plus",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/PRO400H-Plus.NP3"
+  },
+  {
+    "key": "pc-3295dd95ffc8412b",
+    "label": "PRO400H Std",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/PRO400H-Std.NP3"
+  },
+  {
+    "key": "pc-3318ce61020a9505",
+    "label": "Superia Premium 400",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Superia-Premium-400.NP3"
+  },
+  {
+    "key": "pc-352b2b2d942fa50e",
+    "label": "Versa Negative Std",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Versa-Negative-Std-1.NP3"
+  },
+  {
+    "key": "pc-714300f0130880e1",
+    "label": "Versa Positive Std",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Versa-Positive-Std-1.NP3"
+  },
+  {
+    "key": "pc-f29e26ab9590a93a",
+    "label": "Versa Retro Std",
+    "author": "Serban",
+    "source": "Third Party Creators/Serban/Versa-Retro-Std.NP3"
+  },
+  {
+    "key": "pc-a5c1950e7a55ed3c",
+    "label": "AgU100",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/AgU100.NP3"
+  },
+  {
+    "key": "pc-8e860a7efd063bd2",
+    "label": "CUBANO",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/CUBANO.NP3"
+  },
+  {
+    "key": "pc-60090e6c2b09d33c",
+    "label": "E100",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/E100.NP3"
+  },
+  {
+    "key": "pc-4ffe6d32000bb524",
+    "label": "F400H",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/F400H.NP3"
+  },
+  {
+    "key": "pc-e5550073409bd64f",
+    "label": "FProvia100F",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/FProvia100F.NP3"
+  },
+  {
+    "key": "pc-a60659a6e6d647e8",
+    "label": "FSol100",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/FSol100.NP3"
+  },
+  {
+    "key": "pc-c9c0754eae873c7f",
+    "label": "KCHROME",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/KCHROME.NP3"
+  },
+  {
+    "key": "pc-6d3a79caa5b0e93b",
+    "label": "KEktr100",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/KEktr100.NP3"
+  },
+  {
+    "key": "pc-470b2cecfde5714c",
+    "label": "KG200",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/KG200.NP3"
+  },
+  {
+    "key": "pc-384776a142b61e73",
+    "label": "KG200P1",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/KG200P1.NP3"
+  },
+  {
+    "key": "pc-889301da6a030dc5",
+    "label": "KP160",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/KP160.NP3"
+  },
+  {
+    "key": "pc-7c3a7fafafac18d4",
+    "label": "KP400",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/KP400.NP3"
+  },
+  {
+    "key": "pc-3d2684f74cf63afa",
+    "label": "KP800",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/KP800.NP3"
+  },
+  {
+    "key": "pc-1ee79f495d129603",
+    "label": "L100",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/L100.NP3"
+  },
+  {
+    "key": "pc-0c61830f08042707",
+    "label": "LeicaSTD",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/LeicaSTD.NP3"
+  },
+  {
+    "key": "pc-4e0fc4f3b8eb5479",
+    "label": "LeicaVIV",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/LeicaVIV.NP3"
+  },
+  {
+    "key": "pc-c0d087d5f66ddae6",
+    "label": "LoFi3",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/LoFi.NP3"
+  },
+  {
+    "key": "pc-3bbd8afcb48c5b2f",
+    "label": "OptiColour200",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/OptiColour200.NP3"
+  },
+  {
+    "key": "pc-c5933056cf778b43",
+    "label": "WL3",
+    "author": "Stephen Morais",
+    "source": "Third Party Creators/Stephen Morais/WL3.NP3"
+  },
+  {
+    "key": "pc-e304bdb760f2f909",
+    "label": "GRHDF_BLEACH",
+    "author": "yunmin311",
+    "source": "https://github.com/yunmin311/nikon-np3-recipes/blob/d0be7c96a41c9752b9677f833d1cdb8369b206a6/gr-hdf-bleach/GRHDF_BLEACH.NP3",
+    "sha256": "e304bdb760f2f90977b8d722cc6a72edbf2b0860ba94ea31ead2afeb9201507f"
+  },
+  {
+    "key": "pc-ac8454b221438b7a",
+    "label": "GRHDF_NEGFILM",
+    "author": "yunmin311",
+    "source": "https://github.com/yunmin311/nikon-np3-recipes/blob/d0be7c96a41c9752b9677f833d1cdb8369b206a6/gr-hdf-negative-film/GRHDF_NEGFILM.NP3",
+    "sha256": "ac8454b221438b7aee2580aabafc25b9c6e97576078e74f19b0bf60713b1dea4"
+  },
+  {
+    "key": "pc-9d0c891a2982d467",
+    "label": "GRHDF_POSFILM",
+    "author": "yunmin311",
+    "source": "https://github.com/yunmin311/nikon-np3-recipes/blob/d0be7c96a41c9752b9677f833d1cdb8369b206a6/gr-hdf-positive-film/GRHDF_POSFILM.NP3",
+    "sha256": "9d0c891a2982d46783a705d1ff456bddaf2e95e333dbeb5868f02c83e26679c9"
+  },
+  {
+    "key": "pc-27ebd02c27ebb48b",
+    "label": "CineStill 800T SE",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/CineStill_800T_SupraEndura.NP3",
+    "sha256": "27ebd02c27ebb48bf6f307ca0bbe2350c8810b881653e6b451b704ecfe948b07"
+  },
+  {
+    "key": "pc-1f3f7006d5531a9f",
+    "label": "Fuji Acros 100 II",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Fuji_Acros_100_II.NP3",
+    "sha256": "1f3f7006d5531a9fed89bb42a94d90a95931f10a0e548bdef186eabf04fc4edf"
+  },
+  {
+    "key": "pc-433b1e303866e7a3",
+    "label": "Fuji C200",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Fuji_C200.NP3",
+    "sha256": "433b1e303866e7a30b11429bb79925560f56788031e6e21f3a97da5e884430ee"
+  },
+  {
+    "key": "pc-a0ea3d58f08da54f",
+    "label": "Fuji Pro 400H",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Fuji_Pro_400H.NP3",
+    "sha256": "a0ea3d58f08da54f3bdd7d26864c3664a8cecfddf68f426e95889092702a99b2"
+  },
+  {
+    "key": "pc-adbc2e9d5d4f8d09",
+    "label": "Fuji Provia 100F",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Fuji_Provia_100F.NP3",
+    "sha256": "adbc2e9d5d4f8d09f8bb1896656781f80cf8d002d3cad23ad5afb971c8da654f"
+  },
+  {
+    "key": "pc-5b6fe81da5833dcc",
+    "label": "Fuji Velvia 100",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Fuji_Velvia_100.NP3",
+    "sha256": "5b6fe81da5833dcc5a9ad25538272738943fef032a4920ab2ceca8fee7a146bf"
+  },
+  {
+    "key": "pc-52b5445a7ff7656a",
+    "label": "Fuji X-Tra 400",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Fuji_X-Tra_400.NP3",
+    "sha256": "52b5445a7ff7656a25fb36437df6f35083dc45ebc5be78444a880c6ab6452afb"
+  },
+  {
+    "key": "pc-453e35fb41966e61",
+    "label": "Ilford HP5 Plus 400",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Ilford_HP5_Plus_400.NP3",
+    "sha256": "453e35fb41966e614e08f22f42b016570732299aa6135e919bb6a85f1ff75c2c"
+  },
+  {
+    "key": "pc-e62555eeea8d4bad",
+    "label": "Ektachrome 100",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Ektachrome_100.NP3",
+    "sha256": "e62555eeea8d4bad73b959a1046bd5122d779ae1a9635a9b6e37b3b48d8f8847"
+  },
+  {
+    "key": "pc-8b43d88f8c55dd6c",
+    "label": "Kodak Ektar 100 EP",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Ektar_100_EnduraPremier.NP3",
+    "sha256": "8b43d88f8c55dd6c68ec1c2071f0d06fcd3414dd2591f5b63fc142f1b8e0d2ac"
+  },
+  {
+    "key": "pc-b34f6099bdb40f2a",
+    "label": "Kodak Gold 200 EE",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Gold_200_EktacolorEdge.NP3",
+    "sha256": "b34f6099bdb40f2a8bea533e6f886e97334343a273fcb0d9a5b22cc97735d98e"
+  },
+  {
+    "key": "pc-81928f6a7b65d2b6",
+    "label": "Kodak Kodachrome 64",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Kodachrome_64.NP3",
+    "sha256": "81928f6a7b65d2b6f73ad2b7cb45277de325dce9cd872a29750338a32941eae3"
+  },
+  {
+    "key": "pc-2e27ea6fb50e5d5b",
+    "label": "Kodak Portra 160",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Portra_160.NP3",
+    "sha256": "2e27ea6fb50e5d5b3ef59ad20c660fd93de3607abb75292df81897dac9ee91d5"
+  },
+  {
+    "key": "pc-94b6b0b28722e3bb",
+    "label": "Portra 160NC",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Portra_160NC.NP3",
+    "sha256": "94b6b0b28722e3bb5caa9f9dda3b495c7e6b0dae872790d173cc4ee66fb15ca5"
+  },
+  {
+    "key": "pc-77aabc6df2dbb581",
+    "label": "Portra 160VC SE",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Portra_160VC_SupraEndura.NP3",
+    "sha256": "77aabc6df2dbb581c146e842291d798a1b9490b0d02077e1487ee0f1628f6a7a"
+  },
+  {
+    "key": "pc-0428c71d2ca1691f",
+    "label": "Kodak Portra 400",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Portra_400.NP3",
+    "sha256": "0428c71d2ca1691fa5f81c5c489dce05e111f030a93cd7fa8dde6e7d53ec9a62"
+  },
+  {
+    "key": "pc-ed574142077e3a99",
+    "label": "Portra 400NC",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Portra_400NC.NP3",
+    "sha256": "ed574142077e3a996e561a051934962752e33797e826cce27a83034748262dc2"
+  },
+  {
+    "key": "pc-07247192bb44107b",
+    "label": "Portra 400VC SE",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Portra_400VC_SupraEndura.NP3",
+    "sha256": "07247192bb44107b9647c9b82f315e6ca11babda5bac9faa54007210b5693132"
+  },
+  {
+    "key": "pc-6d463a3ea70152a5",
+    "label": "Kodak Portra 800",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Portra_800.NP3",
+    "sha256": "6d463a3ea70152a5ff37690815a5bfde8236607500003ab546c1246b313dfee0"
+  },
+  {
+    "key": "pc-987aedcf7860395e",
+    "label": "Portra 800 Push 1",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Portra_800_Push1.NP3",
+    "sha256": "987aedcf7860395e5491d0ac20d2c282c85ed959434855f20878c8b13cbbd6ba"
+  },
+  {
+    "key": "pc-32f2932363b74457",
+    "label": "Portra 800 Push 2",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Portra_800_Push2.NP3",
+    "sha256": "32f2932363b744570d6ba6320d0ebab25fb670705dd20fb6fce1ce978db46738"
+  },
+  {
+    "key": "pc-7a2e9e3bf60828eb",
+    "label": "Kodak T-Max 100",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_T-Max_100.NP3",
+    "sha256": "7a2e9e3bf60828eb82d518ae63288abffb68c14eb3a6a6da5cd8eb9b4845c757"
+  },
+  {
+    "key": "pc-4e766ffe1dcca421",
+    "label": "Kodak Tri-X 400",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Tri-X_400.NP3",
+    "sha256": "4e766ffe1dcca4211d1d15dcc09239ec533085303213b7c0ba93fef98b074eb5"
+  },
+  {
+    "key": "pc-e230a96fabc74c17",
+    "label": "Ultramax 400 EE",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Ultramax_400_EktacolorEdge.NP3",
+    "sha256": "e230a96fabc74c1725fb7932756bd097e84c316ecb86dd2e349fd6c082a397fb"
+  },
+  {
+    "key": "pc-a1e388862c9df09f",
+    "label": "Kodak Verita 200D",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Verita_200D_2383.NP3",
+    "sha256": "a1e388862c9df09f0a5842e96a69093f553582b573cfce954a1a421bc596e252"
+  },
+  {
+    "key": "pc-df5e056ac6049ef6",
+    "label": "Vision3 200T 2383",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Vision3_200T_2383.NP3",
+    "sha256": "df5e056ac6049ef6d2a39bcdcef84bd68935af5768dc44c7045f250a73f4d119"
+  },
+  {
+    "key": "pc-f2bf4831808a29e1",
+    "label": "Vision3 250D 2383",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Vision3_250D_2383.NP3",
+    "sha256": "f2bf4831808a29e11b829fbf11fc532db5740ae6e882fceda17b0a6e27736ab3"
+  },
+  {
+    "key": "pc-a1ade1495141fd64",
+    "label": "Vision3 500T 2383",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Vision3_500T_2383.NP3",
+    "sha256": "a1ade1495141fd6490f578b1117b10c5258d5bf3765b1ceaef4fdae59e83c02f"
+  },
+  {
+    "key": "pc-ae036c88d082ac5b",
+    "label": "Vision3 50D 2383",
+    "author": "baigeili341-dev · spektrafilm",
+    "source": "https://github.com/baigeili341-dev/Nikon_filmlike_looks/blob/1cdbbd12907dfbf3ad4fe7a99dad26a71ca4e715/Named/Kodak_Vision3_50D_2383.NP3",
+    "sha256": "ae036c88d082ac5b89879d98288edb22c65a8ef8caa86b72d5724fd977f5cddf"
+  },
+  {
+    "key": "pc-3a3d06820561768d",
+    "label": "CS800T Day",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/cinestill-800t/presets/CS800T_Day.NP3",
+    "sha256": "3a3d06820561768d0e41625c77b47c997906053bf820a2e0b1f64c9a31365d4d"
+  },
+  {
+    "key": "pc-11e68f05ce227e36",
+    "label": "CS800T Night",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/cinestill-800t/presets/CS800T_Night.NP3",
+    "sha256": "11e68f05ce227e36b54c3cd167c0dacbb220d0755dedf174abe12f96d810f1f4"
+  },
+  {
+    "key": "pc-03daf4bb6d07d4ae",
+    "label": "CS800T Night V3 Cin",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets-cinema/CS800T_Night_V3_Cinema.NP3",
+    "sha256": "03daf4bb6d07d4ae8d97078d305ffa1ea6c84fdaf0068c2f84f88d75910156b1"
+  },
+  {
+    "key": "pc-9903c8741b5991a5",
+    "label": "V3 250D 5207 V3 Cin",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets-cinema/Vision3_250D_5207_V3_Cinema.NP3",
+    "sha256": "9903c8741b5991a50a6d6fd37b738ac28a4e07433f926e0ca369a46766086c22"
+  },
+  {
+    "key": "pc-2559ccc9203b5add",
+    "label": "V3 500T Night V3 Ci",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets-cinema/Vision3_500T_Night_V3_Cinema.NP3",
+    "sha256": "2559ccc9203b5add4f626a5b5877eb80df978d30309784b7c4e23357e014ef05"
+  },
+  {
+    "key": "pc-bfeece3121df2f63",
+    "label": "CS800T Night V3 Sca",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets-scanner/CS800T_Night_V3_Scan.NP3",
+    "sha256": "bfeece3121df2f63f5c777d7d8ae5f025e900d719c2952f8900c30afc560b387"
+  },
+  {
+    "key": "pc-4fcd43911b6a1b15",
+    "label": "V3 250D 5207 V3 Sca",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets-scanner/Vision3_250D_5207_V3_Scan.NP3",
+    "sha256": "4fcd43911b6a1b1585e01629ec81d6ff8daa4fa5a9992a8770dc697fb9a0a985"
+  },
+  {
+    "key": "pc-ea52343926975672",
+    "label": "V3 500T Night V3 Sc",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets-scanner/Vision3_500T_Night_V3_Scan.NP3",
+    "sha256": "ea5234392697567201076947a183823275d65905962782588899575664670171"
+  },
+  {
+    "key": "pc-e83a5da32fe92d6d",
+    "label": "CS800T Day V3",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets/CS800T_Day_V3.NP3",
+    "sha256": "e83a5da32fe92d6d82838a6f7e7ed62023d5113ab2035973a8773dd14a28443f"
+  },
+  {
+    "key": "pc-5bb17ec1bc042cce",
+    "label": "CS800T Night V3",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets/CS800T_Night_V3.NP3",
+    "sha256": "5bb17ec1bc042cce2364f73e5de6a795033189e795d6093bdbc58488b134480d"
+  },
+  {
+    "key": "pc-b6134229fe2aa355",
+    "label": "Harman Phoenix V3",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets/Harman_Phoenix_II_V3.NP3",
+    "sha256": "b6134229fe2aa3557f08a8f2aa9afe1b31f27c2983c379373a9efd22bab547a5"
+  },
+  {
+    "key": "pc-c277ad8e6344d229",
+    "label": "Kodak Gold 200 V3",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets/Kodak_Gold_200_V3.NP3",
+    "sha256": "c277ad8e6344d22958bd9f82b97c2c28a7f0eb09f698ec54f56263a2a5ced199"
+  },
+  {
+    "key": "pc-dd2468a9f954043d",
+    "label": "Kodak Portra 400 V3",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets/Kodak_Portra_400_V3.NP3",
+    "sha256": "dd2468a9f954043d72155edadc6b3908ea0cc63607213deef5e0ddf2401ae74c"
+  },
+  {
+    "key": "pc-051cb9a349a6ab26",
+    "label": "ORWO NC500 V3",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets/ORWO_NC500_V3.NP3",
+    "sha256": "051cb9a349a6ab269abc06a14c365fd5abe9bed3a852f8b3d4b5c0428c976a6c"
+  },
+  {
+    "key": "pc-d37ac5b7ccedcbef",
+    "label": "V3 250D 5207 V3",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets/Vision3_250D_5207_V3.NP3",
+    "sha256": "d37ac5b7ccedcbef073ed3587f3e798e345c701f2793f7331d31273eab03b617"
+  },
+  {
+    "key": "pc-a77e42b73bc2e6e5",
+    "label": "V3 500T Day V3",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets/Vision3_500T_Day_V3.NP3",
+    "sha256": "a77e42b73bc2e6e5c0bc5fce2a2c4bbf4958f04abb853e191534eeed6684c5c8"
+  },
+  {
+    "key": "pc-5111c9dd657e459b",
+    "label": "V3 500T Night V3",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v3/presets/Vision3_500T_Night_V3.NP3",
+    "sha256": "5111c9dd657e459b7c154399d23d98834501b359388e53d9d20667e2cdc7130e"
+  },
+  {
+    "key": "pc-f325a9bc8bf3aa6b",
+    "label": "CS800T Night V4 Cin",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets-cinema/CS800T_Night_V4_Cinema.NP3",
+    "sha256": "f325a9bc8bf3aa6bc8368b60e1a33ca26bc908aa244e277dd098096f3b353caf"
+  },
+  {
+    "key": "pc-d4e529dfe127e00d",
+    "label": "V3 250D 5207 V4 Cin",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets-cinema/Vision3_250D_5207_V4_Cinema.NP3",
+    "sha256": "d4e529dfe127e00d4cffc0f1003d2b21f96bf7e7ddb7180cad68581676873207"
+  },
+  {
+    "key": "pc-61849e3e39ce00bb",
+    "label": "V3 500T Night V4 Ci",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets-cinema/Vision3_500T_Night_V4_Cinema.NP3",
+    "sha256": "61849e3e39ce00bb4b37aec3b4397e178a6ee1071183465d8eb1ef3995d1b868"
+  },
+  {
+    "key": "pc-0e530930754c017b",
+    "label": "CS800T Night V4 Sca",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets-scanner/CS800T_Night_V4_Scan.NP3",
+    "sha256": "0e530930754c017b5fe3cd53589fa7674e066dd5b4c8ab5f2470bc604c528553"
+  },
+  {
+    "key": "pc-38605171121fd7c4",
+    "label": "V3 250D 5207 V4 Sca",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets-scanner/Vision3_250D_5207_V4_Scan.NP3",
+    "sha256": "38605171121fd7c4cce215b3afa7e9b1faffbca25622df1314dcf3923fcbb14d"
+  },
+  {
+    "key": "pc-80785d9e3e796fe0",
+    "label": "V3 500T Night V4 Sc",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets-scanner/Vision3_500T_Night_V4_Scan.NP3",
+    "sha256": "80785d9e3e796fe08299b01588948f03521ce10e4c1c5438e2e90df56d25a8c3"
+  },
+  {
+    "key": "pc-357a81f98309017f",
+    "label": "CS800T Day V4",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets/CS800T_Day_V4.NP3",
+    "sha256": "357a81f98309017f21b1786f709a4db25c331f8c9dca0dac460b3fedcd8367e4"
+  },
+  {
+    "key": "pc-e3fe2f1a1e020003",
+    "label": "CS800T Night V4",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets/CS800T_Night_V4.NP3",
+    "sha256": "e3fe2f1a1e020003dc0088a46b1774f56516e7dbad669cf93d2679b364864207"
+  },
+  {
+    "key": "pc-8aabe8b6c3367b2c",
+    "label": "Harman Phoenix V4",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets/Harman_Phoenix_II_V4.NP3",
+    "sha256": "8aabe8b6c3367b2ce0a54c50b9a9c348eda8efc69f3daf0399d2e466d7bfdcec"
+  },
+  {
+    "key": "pc-664f9a466d5405b4",
+    "label": "Kodak Gold 200 V4",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets/Kodak_Gold_200_V4.NP3",
+    "sha256": "664f9a466d5405b4d805ebf53d488663810ede0a3737771ef4feef939fd0002a"
+  },
+  {
+    "key": "pc-ac28fd511568d5e1",
+    "label": "Kodak Portra 400 V4",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets/Kodak_Portra_400_V4.NP3",
+    "sha256": "ac28fd511568d5e198c43e2ee92ba6b67b03a01d6e336c3fe230b0545762ce7f"
+  },
+  {
+    "key": "pc-5864217ab44961ff",
+    "label": "ORWO NC500 V4",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets/ORWO_NC500_V4.NP3",
+    "sha256": "5864217ab44961ff22094f9ceb8fd0aa1f413577b7a400d5b2b897d0a00544e2"
+  },
+  {
+    "key": "pc-37c989d6b675a393",
+    "label": "V3 250D 5207 V4",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets/Vision3_250D_5207_V4.NP3",
+    "sha256": "37c989d6b675a3937760a2cb2abbb755c2bc97f13e804ef9b795d9a814254f50"
+  },
+  {
+    "key": "pc-eb376753775f9550",
+    "label": "V3 500T Day V4",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets/Vision3_500T_Day_V4.NP3",
+    "sha256": "eb376753775f9550fcfb7f80629240e4a1d3569dcdaae53c3fc9818b22c9d273"
+  },
+  {
+    "key": "pc-4525bdff05379f58",
+    "label": "V3 500T Night V4",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v4/presets/Vision3_500T_Night_V4.NP3",
+    "sha256": "4525bdff05379f589bb2caf082a260e4b55001e7f6790a7b2dcdeff143f05502"
+  },
+  {
+    "key": "pc-fae8fffc055ccacb",
+    "label": "CS800T Night V5 Cin",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets-cinema/CS800T_Night_V5_Cinema.NP3",
+    "sha256": "fae8fffc055ccacb0fff0676512175a5ce2dab2e50842c7c2e0ffe9473593a45"
+  },
+  {
+    "key": "pc-f31ff0c0a44ceb10",
+    "label": "V3 250D 5207 V5 Cin",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets-cinema/Vision3_250D_5207_V5_Cinema.NP3",
+    "sha256": "f31ff0c0a44ceb10a5e16acb698701f61a802d163deec3431731ffef3b7cdd2d"
+  },
+  {
+    "key": "pc-4e68d2d6c4e45c79",
+    "label": "V3 500T Night V5 Ci",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets-cinema/Vision3_500T_Night_V5_Cinema.NP3",
+    "sha256": "4e68d2d6c4e45c79167b772a2786295e2f2cb16f46d091019757b00df30034ca"
+  },
+  {
+    "key": "pc-ff7f25b543895696",
+    "label": "CS800T Neg Day V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets-direct-negative/CS800T_Day_DirectNeg_V5.NP3",
+    "sha256": "ff7f25b54389569632af61ef1b9fb7e4ebdde400f6ce63edc1dcdc7a07697466"
+  },
+  {
+    "key": "pc-1316887bfc0ea6d8",
+    "label": "CS800T Neg Night V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets-direct-negative/CS800T_Night_DirectNeg_V5.NP3",
+    "sha256": "1316887bfc0ea6d84fa380a783b8698570280470c35902cf5a9151a6c7e462cc"
+  },
+  {
+    "key": "pc-abc459cde2b932e6",
+    "label": "V3 250D Neg V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets-direct-negative/Vision3_250D_5207_DirectNeg_V5.NP3",
+    "sha256": "abc459cde2b932e6560126951006b65bbd003d623c089dff5ca586774d989dc0"
+  },
+  {
+    "key": "pc-8d6823ac196a4a19",
+    "label": "V3 500T Neg Day",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets-direct-negative/Vision3_500T_Day_DirectNeg_V5.NP3",
+    "sha256": "8d6823ac196a4a19faf7ebd0851061195aac94afb2b4a91349d82021d061f87c"
+  },
+  {
+    "key": "pc-9f5d9ed987952e26",
+    "label": "V3 500T Neg Night",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets-direct-negative/Vision3_500T_Night_DirectNeg_V5.NP3",
+    "sha256": "9f5d9ed987952e26e23a8bed90678072a643131c3f0fce694aa8cc663983d393"
+  },
+  {
+    "key": "pc-c63eeb0d4c0c983c",
+    "label": "CS800T Day V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets/CS800T_Day_V5.NP3",
+    "sha256": "c63eeb0d4c0c983c7ad51cd73f9c9e6112eb1fabff92a3024fb3ecd56f191188"
+  },
+  {
+    "key": "pc-a26280debaaa85b1",
+    "label": "CS800T Night V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets/CS800T_Night_V5.NP3",
+    "sha256": "a26280debaaa85b1e406de5c1a7fa79f39b6b893cde508e94312cd82074efae9"
+  },
+  {
+    "key": "pc-a16cb5147af35f73",
+    "label": "Harman Phoenix V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets/Harman_Phoenix_II_V5.NP3",
+    "sha256": "a16cb5147af35f73f625d9f6c890a7171745eca0c79f22bd13423532218fb39e"
+  },
+  {
+    "key": "pc-723fa210a837369b",
+    "label": "Kodak Gold 200 V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets/Kodak_Gold_200_V5.NP3",
+    "sha256": "723fa210a837369b266c1bf1701a4fc529f8040974ebf2656c28fc8620a6282d"
+  },
+  {
+    "key": "pc-f9a578f36a8167d4",
+    "label": "Kodak Portra 400 V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets/Kodak_Portra_400_V5.NP3",
+    "sha256": "f9a578f36a8167d4295155e9559cbfa2071abae372831e4e7b7c8571957d1e72"
+  },
+  {
+    "key": "pc-dc0f747a3ab8e577",
+    "label": "ORWO NC500 V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets/ORWO_NC500_V5.NP3",
+    "sha256": "dc0f747a3ab8e57791d0241af6df565871e3147862c10930d10ceef07c105dd2"
+  },
+  {
+    "key": "pc-94e2b79c812aa70d",
+    "label": "V3 250D 5207 V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets/Vision3_250D_5207_V5.NP3",
+    "sha256": "94e2b79c812aa70d661af5c0b0d10b44abe6349cd5922a9e6bf36a388d45bf36"
+  },
+  {
+    "key": "pc-f86a2df78a61390b",
+    "label": "V3 500T Day V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets/Vision3_500T_Day_V5.NP3",
+    "sha256": "f86a2df78a61390b071d6232c5b11e093163b5ef562f03cf787e5e3aacdc0711"
+  },
+  {
+    "key": "pc-117089654d972c45",
+    "label": "V3 500T Night V5",
+    "author": "SweetSourFox",
+    "source": "https://github.com/SweetSourFox/open-camera-color-studio/blob/228d1de7dc8fe856b8e1f1460f057c74978d40d0/presets/spectral-film-v5/presets/Vision3_500T_Night_V5.NP3",
+    "sha256": "117089654d972c45dc5b81725d95f7a3510b903f58acf49db411191070661ce7"
+  },
+  {
+    "key": "pc-731344e5f67dd09a",
+    "label": "Astia Soft",
+    "author": "good-news-everyone",
+    "source": "https://github.com/good-news-everyone/picture-control-buddy/blob/121374c339f3cc03b51fe8ca6246196f5c644549/web/recipes/np3/Astia%20Soft.NP3",
+    "sha256": "731344e5f67dd09a93259fa93e109c1e12ef19f30d14a1ab39010522815c2720"
+  },
+  {
+    "key": "pc-f6651531698e9223",
+    "label": "Classic Chrome",
+    "author": "good-news-everyone",
+    "source": "https://github.com/good-news-everyone/picture-control-buddy/blob/121374c339f3cc03b51fe8ca6246196f5c644549/web/recipes/np3/Classic%20Chrome.NP3",
+    "sha256": "f6651531698e9223ebbfd9b1da00ae42f1721a84d4d0a87d9a1ac70f00c05430"
+  },
+  {
+    "key": "pc-3e7a5bb817aac668",
+    "label": "Classic Neg",
+    "author": "good-news-everyone",
+    "source": "https://github.com/good-news-everyone/picture-control-buddy/blob/121374c339f3cc03b51fe8ca6246196f5c644549/web/recipes/np3/Classic%20Neg.NP3",
+    "sha256": "3e7a5bb817aac6682a8e49e81250c37892a1c72a68988209ab6bc905c7c7e7d6"
+  },
+  {
+    "key": "pc-2d5c72a3fada7bca",
+    "label": "Eterna",
+    "author": "good-news-everyone",
+    "source": "https://github.com/good-news-everyone/picture-control-buddy/blob/121374c339f3cc03b51fe8ca6246196f5c644549/web/recipes/np3/Eterna.NP3",
+    "sha256": "2d5c72a3fada7bca2ae8ad896309c9f2760a2e0388826cb8bf0be4ab00176a98"
+  },
+  {
+    "key": "pc-fe4abd45f2ad2c8e",
+    "label": "Pro Neg Hi",
+    "author": "good-news-everyone",
+    "source": "https://github.com/good-news-everyone/picture-control-buddy/blob/121374c339f3cc03b51fe8ca6246196f5c644549/web/recipes/np3/Pro%20Neg%20Hi.NP3",
+    "sha256": "fe4abd45f2ad2c8e8005e69269de69c537207650d7ff754c4efdd0ff17c3af86"
+  },
+  {
+    "key": "pc-903e62fda7929eef",
+    "label": "Pro Neg Std",
+    "author": "good-news-everyone",
+    "source": "https://github.com/good-news-everyone/picture-control-buddy/blob/121374c339f3cc03b51fe8ca6246196f5c644549/web/recipes/np3/Pro%20Neg%20Std.NP3",
+    "sha256": "903e62fda7929eef4d400336069e699b27f301c832d402b4b7daa143229eb05f"
+  },
+  {
+    "key": "pc-97e27854682ca2b7",
+    "label": "Provia Standard",
+    "author": "good-news-everyone",
+    "source": "https://github.com/good-news-everyone/picture-control-buddy/blob/121374c339f3cc03b51fe8ca6246196f5c644549/web/recipes/np3/Provia%20Standard.NP3",
+    "sha256": "97e27854682ca2b754b7425e14c7cd2034444e1fdbb80d1b01bd46a55468ee2b"
+  },
+  {
+    "key": "pc-2817e55c33bef706",
+    "label": "Velvia Vivid",
+    "author": "good-news-everyone",
+    "source": "https://github.com/good-news-everyone/picture-control-buddy/blob/121374c339f3cc03b51fe8ca6246196f5c644549/web/recipes/np3/Velvia%20Vivid.NP3",
+    "sha256": "2817e55c33bef706ccc2932571ccb4023643d90c79732a33d4937dbfc48e2429"
+  }
+]
