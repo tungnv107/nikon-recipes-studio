@@ -1,16 +1,22 @@
+<img src="src/ZfRecipe/Branding/app-icon.png" width="96" height="96" alt="Biểu tượng Zf Recipe Studio">
+
 # Zf Recipe Studio 0.2.3
 
-Ứng dụng desktop cho Nikon Zf trên Windows và macOS. Giao diện dùng tiếng Anh. Bố cục tham chiếu hai phiên bản Fuji Recipe Bench, gồm núm chọn bank, chín ô cục bộ, ảnh xem trước có HUD, lưới WB và các núm chỉnh màu.
+Thử 353 recipe trên ảnh của bạn, so sánh trước và sau khi chỉnh màu, rồi xuất Picture Control `.NP3` cho Nikon Zf. Ứng dụng chạy trên Windows và macOS, có giao diện tiếng Anh và thư viện recipe dùng được ngoại tuyến.
 
-## Mở ứng dụng
+## Tải Zf Recipe Studio v0.2.3
 
-| Nền tảng | Gói trong thư mục dist |
+| Máy tính | Tải từ GitHub Release |
 | --- | --- |
-| Windows x64 | [Bộ cài](dist/updates-win-x64/ZfRecipeStudio-win-x64-Setup.exe) · [ZIP](dist/ZfRecipeStudio-0.2.3-win-x64.zip) |
-| Mac Apple Silicon | [ZIP](dist/ZfRecipeStudio-0.2.3-osx-arm64.zip) |
-| Mac Intel | [ZIP](dist/ZfRecipeStudio-0.2.3-osx-x64.zip) |
+| Windows x64 | [Tải bộ cài Windows (.exe)](https://github.com/tungnv107/nikon-recipes-studio/releases/download/v0.2.3/ZfRecipeStudio-win-x64-Setup.exe) |
+| Mac Apple Silicon (chip dòng M) | [Tải bản Apple Silicon (.zip)](https://github.com/tungnv107/nikon-recipes-studio/releases/download/v0.2.3/ZfRecipeStudio-0.2.3-osx-arm64.zip) |
+| Mac Intel | [Tải bản Intel (.zip)](https://github.com/tungnv107/nikon-recipes-studio/releases/download/v0.2.3/ZfRecipeStudio-0.2.3-osx-x64.zip) |
 
-Với bản ZIP, giải nén toàn bộ và mở `ZfRecipe.exe` hoặc `Zf Recipe Studio.app`. Các gói gồm .NET runtime. LibRaw trên Windows dùng Microsoft Visual C++ Redistributable x64. Bộ cài Windows có khai báo thành phần này.
+Trên Windows, chạy bộ cài `.exe`. Trên Mac, giải nén tệp `.zip` rồi mở **Zf Recipe Studio.app**. Cả ba gói đều kèm .NET runtime. [Ghi chú phát hành v0.2.3](https://github.com/tungnv107/nikon-recipes-studio/releases/tag/v0.2.3)
+
+## Giao diện ứng dụng
+
+![Giao diện Zf Recipe Studio trên Windows với recipe Portra ở ô C2, ảnh cà phê xem trước và các điều khiển cân bằng trắng, tương phản, độ bão hòa](docs/images/zf-recipe-studio-v0.2.3-windows.png)
 
 ## Tạo recipe và xuất cho Zf
 
@@ -67,6 +73,11 @@ dotnet run --project checks/ZfRecipe.Checks.csproj -c Release
 
 Có thể bỏ tham số `-Vpk` để chỉ tạo ZIP. Bản cài Velopack macOS cần được đóng gói trên macOS. [Hạn chế build chéo của Velopack](https://docs.velopack.io/packaging/cross-compiling)
 
-## Nguồn ảnh và preset
+## Bản quyền và ghi công
 
-Ảnh cà phê do Rachel Michetti chụp tại Pikolo Espresso Bar, giấy phép CC0. Ảnh sân ga Chicago do Jack Delano chụp, thuộc sưu tập FSA/OWI của Library of Congress. Các ảnh dùng làm ảnh tham chiếu chung khi so màu. Nguồn và tác giả của các preset được ghi trong phần thư viện ở trên. [Ảnh cà phê](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coffee) · [Ảnh Chicago](https://www.loc.gov/item/2017878036/) · [LibRaw](https://www.libraw.org/download)
+© 2026 Nguyễn Văn Tùng (tungnv107) đối với phần mã nguồn do tác giả phát triển cho Zf Recipe Studio. Đây là dự án cộng đồng độc lập dành cho người dùng Nikon Zf. [Kho mã nguồn](https://github.com/tungnv107/nikon-recipes-studio)
+
+- **Dự án tham khảo.** Ý tưởng và bố cục bàn chỉnh recipe dựa trên **Fuji Recipe Bench** của **outlawcode**. Phần xử lý Picture Control và xuất NP3 được phát triển riêng cho Nikon Zf. [Repo gốc cho macOS](https://github.com/outlawcode/fuji-recipe-bench) · [Repo gốc cho Windows](https://github.com/outlawcode/fuji-recipe-bench-windows)
+- **Preset.** Các tác giả giữ quyền đối với preset của mình. Bộ 264 preset ban đầu đến từ kho Nikon-Recipes. Trong 89 preset bổ sung, bộ GR HDF yêu cầu ghi công yunmin311, bộ Filmlike Looks dùng CC BY-SA 4.0, bộ của SweetSourFox dùng CC BY-NC-SA 4.0 kèm ngoại lệ cho nhiếp ảnh và chỉnh màu thương mại, còn Picture Control Buddy dùng MIT. [Nguồn 264 preset](https://github.com/shouryan01/Nikon-Recipes/tree/e3b71fb9f34437fdf7a4ac7a080303003217f9f2) · [Tác giả và điều khoản của các bộ bổ sung](src/ZfRecipe/PresetCredits/README.md)
+- **Ảnh mẫu.** Ảnh tách cà phê trong ảnh chụp giao diện do Rachel Michetti chụp tại Pikolo Espresso Bar và phát hành theo CC0. Ảnh sân ga Chicago do Jack Delano chụp, thuộc bộ sưu tập FSA/OWI của Library of Congress. [Ảnh cà phê](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coffee) · [Ảnh Chicago](https://www.loc.gov/item/2017878036/)
+- **Giải mã NEF.** Ứng dụng sử dụng LibRaw của LibRaw LLC. Thư viện được cung cấp theo LGPL 2.1 hoặc CDDL 1.0. [Thông báo bản quyền LibRaw](src/ZfRecipe/Native/licenses/COPYRIGHT) · [LGPL 2.1](src/ZfRecipe/Native/licenses/LICENSE.LGPL) · [CDDL 1.0](src/ZfRecipe/Native/licenses/LICENSE.CDDL)
