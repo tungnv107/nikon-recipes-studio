@@ -14,6 +14,20 @@ Thử 353 recipe trên ảnh của bạn, so sánh trước và sau khi chỉnh 
 
 Trên Windows, chạy bộ cài `.exe`. Trên Mac, giải nén tệp `.zip` rồi mở **Zf Recipe Studio.app**. Cả ba gói đều kèm .NET runtime. [Ghi chú phát hành v0.2.3](https://github.com/tungnv107/nikon-recipes-studio/releases/tag/v0.2.3)
 
+## Máy ảnh tương thích
+
+Cả 353 preset trong thư viện v0.2.3 đều dùng **Flexible Color** (`.NP3` phiên bản `0310`). Để nạp preset từ thẻ nhớ, hãy tra đúng mẫu máy và firmware trong bảng. Danh sách dựa trên tài liệu của Nikon về định dạng mà thân máy đọc được. Dự án đã kiểm tra các tệp xuất bằng phần mềm, chưa thử nạp trên từng thân máy.
+
+| Máy ảnh | Recipe có thể nạp từ thẻ | Tài liệu Nikon |
+| --- | --- | --- |
+| Z5II, Z5IIC, Z6III, Z50II, Z70, ZR | 353 preset Flexible Color | [Danh sách máy hỗ trợ Flexible Color](https://www.nikonusa.com/content/nx-studio) |
+| Zf | 353 preset Flexible Color từ firmware **C 2.00** | [Hướng dẫn firmware Zf](https://onlinemanual.nikonimglib.com/zf/en/adding_cloud_picture_control_368.html) |
+| Z8 | 353 preset Flexible Color từ firmware **C 3.00** | [Picture Control trên Z8](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/picture-controls-step-by-step) |
+| Z9 | 353 preset Flexible Color từ firmware **C 5.30** | [Lịch sử firmware Z9](https://downloadcenter.nikonimglib.com/en/download/fw/607.html) |
+| Z5, Z6, Z6II, Z7, Z7II, Z30, Z50, Z fc, D6, D780 | Recipe tự tạo dùng NP3 cơ bản (`0300`) | [Định dạng theo máy ảnh](https://nikonimglib.com/npcu/onlinehelp/en/pc007500.html) · [Các máy EXPEED 6 của Nikon](https://nij.nikon.com/support/faq/products/article?articleNo=000055730) |
+
+**Nếu dùng EXPEED 6**, chọn **+ New**, chọn một trong sáu Picture Control nền (Standard, Neutral, Vivid, Portrait, Landscape hoặc Flat), chỉnh thông số rồi chọn **Export NP3 → Write to memory card…**. Bản v0.2.3 chỉ xuất 353 preset có sẵn dưới dạng Flexible Color, vì vậy các máy EXPEED 6 trong bảng cần dùng recipe tự tạo.
+
 ## Giao diện ứng dụng
 
 ![Giao diện Zf Recipe Studio trên Windows với recipe Portra ở ô C2, ảnh cà phê xem trước và các điều khiển cân bằng trắng, tương phản, độ bão hòa](docs/images/zf-recipe-studio-v0.2.3-windows.png)
