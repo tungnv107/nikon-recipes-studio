@@ -9,6 +9,8 @@ internal static class RawPhoto
     {
         var onMac = OperatingSystem.IsMacOS();
         var exe = Path.Combine(AppContext.BaseDirectory, "Native", onMac ? "osx" : "win-x64", onMac ? "dcraw_emu" : "dcraw_emu.exe");
+        if (onMac && File.Exists(Path.Combine(AppContext.BaseDirectory, "dcraw_emu")))
+            exe = Path.Combine(AppContext.BaseDirectory, "dcraw_emu");
         var folder = Directory.CreateTempSubdirectory("zf-develop-");
         try
         {

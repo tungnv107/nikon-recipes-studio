@@ -1,0 +1,91 @@
+name: Apple Silicon package
+on:
+  workflow_dispatch:
+    inputs:
+      distribution:
+        description: Sign with Developer ID and notarize for public distribution
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.314
+      - name: Select build SDK
+        run: dotnet new globaljson --sdk-version 9.0.314 --roll-forward disable
+      - name: Configure release signing
+        if: inputs.distribution
+        env:
+          P12: ${{ secrets.MAC_CERT_P12_BASE64 }}
+          P12_PASSWORD: ${{ secrets.MAC_CERT_PASSWORD }}
+          KEY_ID: ${{ secrets.APPLE_API_KEY_ID }}
+          ISSUER_ID: ${{ secrets.APPLE_API_ISSUER_ID }}
+          PRIVATE_KEY: ${{ secrets.APPLE_API_PRIVATE_KEY }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          : "${P12:?Missing MAC_CERT_P12_BASE64}" "${P12_PASSWORD:?Missing MAC_CERT_PASSWORD}"
+          : "${KEY_ID:?Missing APPLE_API_KEY_ID}" "${ISSUER_ID:?Missing APPLE_API_ISSUER_ID}" "${PRIVATE_KEY:?Missing APPLE_API_PRIVATE_KEY}"
+          umask 077
+          keychain="$RUNNER_TEMP/release.keychain-db"
+          password="$(openssl rand -hex 32)"
+          security create-keychain -p "$password" "$keychain"
+          security set-keychain-settings -lut 3600 "$keychain"
+          security unlock-keychain -p "$password" "$keychain"
+          security list-keychains -d user -s "$keychain" "$HOME/Library/Keychains/login.keychain-db"
+          printf '%s' "$P12" | base64 -D > "$RUNNER_TEMP/signing.p12"
+          security import "$RUNNER_TEMP/signing.p12" -k "$keychain" -P "$P12_PASSWORD" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple: -s -k "$password" "$keychain" >/dev/null
+          identity="$(security find-identity -v -p codesigning "$keychain" | awk '/"Developer ID Application:/ {print $2; exit}')"
+          test -n "$identity"
+          echo "MAC_SIGNING_IDENTITY=$identity" >> "$GITHUB_ENV"
+          printf '%s\n' "$PRIVATE_KEY" > "$RUNNER_TEMP/notary.p8"
+          xcrun notarytool store-credentials zf-notary --keychain "$keychain" --key "$RUNNER_TEMP/notary.p8" --key-id "$KEY_ID" --issuer "$ISSUER_ID"
+          rm -f "$RUNNER_TEMP/signing.p12" "$RUNNER_TEMP/notary.p8"
+      - name: Build Apple Silicon app
+        shell: pwsh
+        run: ./packaging/build.ps1 -Targets osx-arm64 -MacSigningIdentity $env:MAC_SIGNING_IDENTITY
+      - name: Notarize and staple
+        if: inputs.distribution
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive=(dist/*-osx-arm64.zip)
+          xcrun notarytool submit "${archive[0]}" --keychain "$RUNNER_TEMP/release.keychain-db" --keychain-profile zf-notary --wait --timeout 30m --output-format json > "$RUNNER_TEMP/notary.json"
+          jq -er '.status == "Accepted"' "$RUNNER_TEMP/notary.json"
+          work="$(mktemp -d)"
+          ditto -x -k "${archive[0]}" "$work"
+          app="$work/Zf Recipe Studio.app"
+          xcrun stapler staple "$app"
+          xcrun stapler validate "$app"
+          ditto -c -k --keepParent "$app" "$work/stapled.zip"
+          mv "$work/stapled.zip" "${archive[0]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apple-silicon-${{ inputs.distribution && 'distribution' || 'test' }}
+          path: dist/*-osx-arm64.zip
+          if-no-files-found: error
+  launch:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, xcode-27]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: apple-silicon-${{ inputs.distribution && 'distribution' || 'test' }}
+          path: dist
+      - name: Verify the packaged app and open it with Launch Services
+        env:
+          DISTRIBUTION: ${{ inputs.distribution }}
+        run: bash packaging/test-mac-arm64.sh dist/*-osx-arm64.zip

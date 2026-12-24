@@ -2,9 +2,11 @@
 param(
     [ValidateSet('win-x64', 'osx-arm64', 'osx-x64')][string[]] $Targets = @('win-x64', 'osx-arm64', 'osx-x64'),
     [string] $RcCodesign = 'rcodesign',
-    [string] $Vpk
+    [string] $Vpk,
+    [string] $MacSigningIdentity
 )
 $ErrorActionPreference = 'Stop'
+if ($MacSigningIdentity -and !$IsMacOS) { throw 'Developer ID signing requires this script to run on macOS.' }
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $project = Join-Path $root 'src/ZfRecipe/ZfRecipe.csproj'
 $dist = [IO.Directory]::CreateDirectory((Join-Path $root 'dist')).FullName
@@ -22,15 +24,38 @@ foreach ($rid in $Targets) {
     $archive = Join-Path $dist "ZfRecipeStudio-$version-$rid.zip"
     $tempZip = Join-Path $stage 'package.tmp'
     try {
-        dotnet publish $project -c Release -r $rid --self-contained true --no-restore -o $payload -p:DebugType=None -p:DebugSymbols=false
+        $publishOptions = if ($isMac) { @('-p:PublishSingleFile=true', '-p:EnableSingleFileAnalyzer=false') } else { @() }
+        dotnet publish $project -c Release -r $rid --self-contained true --no-restore -o $payload -p:DebugType=None -p:DebugSymbols=false @publishOptions
         if ($LASTEXITCODE) { throw "Publish failed for $rid." }
         if ($isMac) {
             Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'Info.plist') -Destination $appFolder
             $resources = [IO.Directory]::CreateDirectory((Join-Path $appFolder 'Resources')).FullName
             Copy-Item -LiteralPath $iconPath -Destination $resources
+            Move-Item -LiteralPath (Join-Path $payload 'PresetCredits') -Destination $resources
+            Move-Item -LiteralPath (Join-Path $payload 'Native/licenses') -Destination $resources
+            Move-Item -LiteralPath (Join-Path $payload 'Native/osx/dcraw_emu') -Destination $payload
+            # Only remove empty staging directories. Unexpected new payload files are a packaging error.
+            [IO.Directory]::Delete((Join-Path $payload 'Native/osx'))
+            [IO.Directory]::Delete((Join-Path $payload 'Native'))
             $bundle = [IO.Path]::GetDirectoryName($appFolder)
-            & $RcCodesign sign --timestamp-url none $bundle
-            if ($LASTEXITCODE) { throw "Ad-hoc signing failed for $rid." }
+            if ($IsMacOS) {
+                $identity = if ($MacSigningIdentity) { $MacSigningIdentity } else { '-' }
+                $timestamp = if ($MacSigningIdentity) { '--timestamp' } else { '--timestamp=none' }
+                foreach ($binary in Get-ChildItem -File -LiteralPath $payload) {
+                    chmod 755 $binary.FullName
+                    if ($LASTEXITCODE) { throw "chmod failed for $binary." }
+                    if ($binary.Name -eq 'ZfRecipe') { continue }
+                    codesign --force --sign $identity $timestamp --options runtime $binary.FullName
+                    if ($LASTEXITCODE) { throw "Signing failed for $binary." }
+                }
+                codesign --force --sign $identity $timestamp --options runtime --entitlements (Join-Path $PSScriptRoot 'macos.entitlements') $bundle
+                if ($LASTEXITCODE) { throw 'Bundle signing failed.' }
+                codesign --verify --deep --strict --verbose=2 $bundle
+                if ($LASTEXITCODE) { throw 'Bundle verification failed.' }
+            } else {
+                & $RcCodesign sign --timestamp-url none $bundle
+                if ($LASTEXITCODE) { throw "Ad-hoc signing failed for $rid." }
+            }
         }
         if ($Vpk -and (!$isMac -or $IsMacOS)) {
             $releaseDir = Join-Path $dist "updates-$rid"
@@ -46,6 +71,13 @@ foreach ($rid in $Targets) {
                     [IO.File]::Move($package.FullName,(Join-Path $releaseDir $package.Name),$true)
                 }
             }
+        }
+        if ($isMac -and $IsMacOS) {
+            ditto -c -k --keepParent $bundle $tempZip
+            if ($LASTEXITCODE) { throw 'Mac ZIP creation failed.' }
+            [IO.File]::Move($tempZip, $archive, $true)
+            Write-Output $archive
+            continue
         }
         $files = @(Get-ChildItem -File -Recurse -LiteralPath $stage)
         $zip = [IO.Compression.ZipFile]::Open($tempZip, [IO.Compression.ZipArchiveMode]::Create)
