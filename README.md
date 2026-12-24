@@ -1,6 +1,6 @@
 # Zf Recipe Studio 0.2.3
 
-Ứng dụng desktop cho Nikon Zf trên Windows và macOS. Giao diện dùng tiếng Anh. Bố cục tham chiếu hai phiên bản Fuji Recipe Bench, gồm núm chọn bank, chín ô cục bộ, ảnh xem trước có HUD, lưới WB và các núm chỉnh màu. [Bản tham chiếu Windows](https://github.com/outlawcode/fuji-recipe-bench-windows) · [Bản tham chiếu macOS](https://github.com/outlawcode/fuji-recipe-bench)
+Ứng dụng desktop cho Nikon Zf trên Windows và macOS. Giao diện dùng tiếng Anh. Bố cục tham chiếu hai phiên bản Fuji Recipe Bench, gồm núm chọn bank, chín ô cục bộ, ảnh xem trước có HUD, lưới WB và các núm chỉnh màu.
 
 ## Mở ứng dụng
 
