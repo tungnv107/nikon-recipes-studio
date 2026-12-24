@@ -9,10 +9,12 @@ Thử 353 recipe trên ảnh của bạn, so sánh trước và sau khi chỉnh 
 | Máy tính | Tải từ GitHub Release |
 | --- | --- |
 | Windows x64 | [Tải bộ cài Windows (.exe)](https://github.com/tungnv107/nikon-recipes-studio/releases/download/v0.2.3/ZfRecipeStudio-win-x64-Setup.exe) |
-| Mac Apple Silicon (chip dòng M) | [Tải bản Apple Silicon (.zip)](https://github.com/tungnv107/nikon-recipes-studio/releases/download/v0.2.3/ZfRecipeStudio-0.2.3-osx-arm64.zip) |
+| Mac Apple Silicon (chip dòng M) | [Tải bản thử nghiệm Apple Silicon (.zip)](https://github.com/tungnv107/nikon-recipes-studio/releases/download/v0.2.3/ZfRecipeStudio-0.2.3-osx-arm64.zip) |
 | Mac Intel | [Tải bản Intel (.zip)](https://github.com/tungnv107/nikon-recipes-studio/releases/download/v0.2.3/ZfRecipeStudio-0.2.3-osx-x64.zip) |
 
 Trên Windows, chạy bộ cài `.exe`. Trên Mac, giải nén tệp `.zip` rồi mở **Zf Recipe Studio.app**. Cả ba gói đều kèm .NET runtime. [Ghi chú phát hành v0.2.3](https://github.com/tungnv107/nikon-recipes-studio/releases/tag/v0.2.3)
+
+**Lưu ý cho Mac Apple Silicon:** Bản thử nghiệm chưa được Apple công chứng, nên macOS có thể chặn ứng dụng tải từ Internet.
 
 ## Máy ảnh tương thích
 
@@ -66,7 +68,7 @@ Darkroom dùng LibRaw 0.22.3 để giải mã NEF được hỗ trợ và bảng
 
 - Đã chạy giao diện Windows, kiểm tra lưu/mở recipe, bank, thanh so sánh, WB, Darkroom và đối chiếu màn hình. Đã giải mã toàn khung một NEF lossless 24,5 MP chụp bằng Nikon Zf, rồi kiểm tra model máy và recipe trong JPEG xuất. Các kiểu nén NEF khác còn tùy hỗ trợ của LibRaw. [File kiểm thử của raw.pixls.us](https://raw.pixls.us/getfile.php/6885/nice/Nikon%20-%20Z%20f%20-%2014bit%2014bit%20compressed%20%283%3A2%29.NEF)
 - Đã đối chiếu mọi byte của 353 preset khi xuất nguyên bản, kiểm tra trường chỉnh sửa và dùng hai bộ đọc độc lập để đọc lại NP3 do app xuất. [Bộ đọc NP3 cơ bản](https://github.com/tvgenious89/nikon-pc) · [Bộ đọc Flexible Color](https://github.com/ssssota/nikon-flexible-color-picture-control)
-- Hai bản macOS được build chéo và ký ad-hoc. Đã kiểm tra cấu trúc gói, kiến trúc và quyền chạy. Chưa chạy thử trên Mac thật hoặc notarize với Apple.
+- Bản thử nghiệm Apple Silicon được build trên macOS ARM64. Sau khi giải nén, gói đã qua kiểm tra chữ ký và mở được cửa sổ ứng dụng trên macOS 15.8.3 và 27.0.1 trong GitHub Actions. Bản Intel được build chéo và đã được kiểm tra cấu trúc gói, kiến trúc và quyền chạy. Cả hai bản dùng chữ ký ad-hoc. [Kết quả kiểm thử Apple Silicon](https://github.com/tungnv107/nikon-recipes-studio/actions/runs/51511034370)
 - Việc nạp lên Zf thật và nhập vào NX Studio chưa được thử trong môi trường này. Đồng bộ trực tiếp C1–C9 qua USB, phát triển RAW bằng bộ xử lý trong thân máy, và HDR/HEIF còn chưa được triển khai. Luồng Nikon hiện dùng file NP3 và thẻ nhớ.
 - Bản cài Velopack hỗ trợ kiểm tra khi mở app, tải bản mới và khởi động lại sau khi xác nhận. Chọn thư mục phát hành tin cậy ở **Updates…** hoặc cấu hình biến `ZFRECIPE_UPDATE_FEED` trỏ tới thư mục phát hành/nguồn HTTPS riêng. Thư mục `dist/updates-win-x64` là kênh Windows cục bộ. Chưa có kênh phát hành công khai hoặc kiểm thử nâng cấp giữa hai phiên bản đã cài.
 
