@@ -1,5 +1,7 @@
 using Avalonia;
+using Avalonia.Controls;
 using Avalonia.Controls.ApplicationLifetimes;
+using Avalonia.Platform;
 using Avalonia.Themes.Fluent;
 using Avalonia.Styling;
 
@@ -21,6 +23,11 @@ internal sealed class StudioApp : Application
     public override void Initialize()
     {
         Styles.Add(new FluentTheme());
+        using var iconStream = AssetLoader.Open(new Uri("avares://ZfRecipe/Branding/app-icon.png"));
+        Styles.Add(new Style(s => s.Is<Window>())
+        {
+            Setters = { new Setter(Window.IconProperty, new WindowIcon(iconStream)) }
+        });
         RequestedThemeVariant = ThemeVariant.Dark;
     }
 

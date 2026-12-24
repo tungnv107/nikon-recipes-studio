@@ -120,6 +120,7 @@ internal static class Program
             void Click(string name) => Control<Button>(name).RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
             win.Show();
             Dispatcher.UIThread.RunJobs();
+            Check(win.Icon != null, "Native editor window uses the application icon");
             Check(Control<TextBox>("RecipeName").Text == recipe.Name && Control<NumericUpDown>("Temperature").Value == 6200,
                 "Open a saved bank in the native editor");
             Control<TextBox>("RecipeName").Text = "Phiên bản mới";

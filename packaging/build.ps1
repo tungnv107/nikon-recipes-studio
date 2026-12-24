@@ -14,6 +14,8 @@ if ($LASTEXITCODE) { throw 'NuGet restore failed.' }
 foreach ($rid in $Targets) {
     $stage = [IO.Directory]::CreateDirectory((Join-Path $build ([guid]::NewGuid().ToString('N')))).FullName
     $isMac = $rid.StartsWith('osx')
+    $iconName = if ($isMac) { 'app-icon.icns' } else { 'app-icon.ico' }
+    $iconPath = Join-Path $root "src/ZfRecipe/Branding/$iconName"
     $appFolder = Join-Path $stage 'Zf Recipe Studio.app/Contents'
     $payload = if ($isMac) { Join-Path $appFolder 'MacOS' } else { Join-Path $stage 'Zf Recipe Studio' }
     $version = ([xml](Get-Content -Raw $project)).Project.PropertyGroup.Version
@@ -24,6 +26,8 @@ foreach ($rid in $Targets) {
         if ($LASTEXITCODE) { throw "Publish failed for $rid." }
         if ($isMac) {
             Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'Info.plist') -Destination $appFolder
+            $resources = [IO.Directory]::CreateDirectory((Join-Path $appFolder 'Resources')).FullName
+            Copy-Item -LiteralPath $iconPath -Destination $resources
             $bundle = [IO.Path]::GetDirectoryName($appFolder)
             & $RcCodesign sign --timestamp-url none $bundle
             if ($LASTEXITCODE) { throw "Ad-hoc signing failed for $rid." }
@@ -35,7 +39,7 @@ foreach ($rid in $Targets) {
             $repeat = Test-Path (Join-Path $releaseDir "ZfRecipeStudio-$version-$rid-full.nupkg")
             $vpkOutput = if ($repeat) { Join-Path $stage 'installer' } else { $releaseDir }
             $prereqs = if ($isMac) { @() } else { @('--framework','vcredist143-x64') }
-            & $Vpk pack --packId ZfRecipeStudio --packTitle 'Zf Recipe Studio' --packVersion $version --packDir $packDir --mainExe $entryPoint --channel $rid --runtime $rid --outputDir $vpkOutput @prereqs
+            & $Vpk pack --packId ZfRecipeStudio --packTitle 'Zf Recipe Studio' --packVersion $version --packDir $packDir --mainExe $entryPoint --icon $iconPath --channel $rid --runtime $rid --outputDir $vpkOutput @prereqs
             if ($LASTEXITCODE) { throw "Velopack failed for $rid." }
             if ($repeat) {
                 foreach ($package in Get-ChildItem -File -LiteralPath $vpkOutput) {

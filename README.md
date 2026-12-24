@@ -1,4 +1,4 @@
-# Zf Recipe Studio 0.2.2
+# Zf Recipe Studio 0.2.3
 
 Ứng dụng desktop cho Nikon Zf trên Windows và macOS. Giao diện dùng tiếng Anh. Bố cục tham chiếu hai phiên bản Fuji Recipe Bench, gồm núm chọn bank, chín ô cục bộ, ảnh xem trước có HUD, lưới WB và các núm chỉnh màu. [Bản tham chiếu Windows](https://github.com/outlawcode/fuji-recipe-bench-windows) · [Bản tham chiếu macOS](https://github.com/outlawcode/fuji-recipe-bench)
 
@@ -6,9 +6,9 @@
 
 | Nền tảng | Gói trong thư mục dist |
 | --- | --- |
-| Windows x64 | [Bộ cài](dist/updates-win-x64/ZfRecipeStudio-win-x64-Setup.exe) · [ZIP](dist/ZfRecipeStudio-0.2.2-win-x64.zip) |
-| Mac Apple Silicon | [ZIP](dist/ZfRecipeStudio-0.2.2-osx-arm64.zip) |
-| Mac Intel | [ZIP](dist/ZfRecipeStudio-0.2.2-osx-x64.zip) |
+| Windows x64 | [Bộ cài](dist/updates-win-x64/ZfRecipeStudio-win-x64-Setup.exe) · [ZIP](dist/ZfRecipeStudio-0.2.3-win-x64.zip) |
+| Mac Apple Silicon | [ZIP](dist/ZfRecipeStudio-0.2.3-osx-arm64.zip) |
+| Mac Intel | [ZIP](dist/ZfRecipeStudio-0.2.3-osx-x64.zip) |
 
 Với bản ZIP, giải nén toàn bộ và mở `ZfRecipe.exe` hoặc `Zf Recipe Studio.app`. Các gói gồm .NET runtime. LibRaw trên Windows dùng Microsoft Visual C++ Redistributable x64. Bộ cài Windows có khai báo thành phần này.
 

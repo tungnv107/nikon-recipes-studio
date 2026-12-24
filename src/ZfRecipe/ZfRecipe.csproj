@@ -6,13 +6,15 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>ZfRecipe</AssemblyName>
     <Product>Zf Recipe Studio</Product>
-    <Version>0.2.2</Version>
+    <Version>0.2.3</Version>
+    <ApplicationIcon>Branding/app-icon.ico</ApplicationIcon>
     <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
     <RuntimeIdentifiers>win-x64;osx-arm64;osx-x64</RuntimeIdentifiers>
   </PropertyGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="ZfRecipe.Checks" />
+    <AvaloniaResource Include="Branding/app-icon.png" />
     <EmbeddedResource Include="Assets/**/*" LogicalName="sample.%(Filename)%(Extension)" />
     <None Update="Native/licenses/*" CopyToOutputDirectory="PreserveNewest" />
     <None Update="PresetCredits/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />

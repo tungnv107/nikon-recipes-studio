@@ -1,0 +1,16 @@
+Zf Recipe Studio – thử màu trên ảnh của mình trước khi nạp vào Nikon Zf
+
+Chào anh em nhóm Nikon! Mình làm Zf Recipe Studio để thử màu trên chính ảnh mình chụp trước khi chọn recipe mang ra ngoài chụp. Một tông màu nhìn rất đẹp trên ảnh phố đôi khi lại hơi gắt trên da người.
+
+Mình phát triển app dựa trên ý tưởng và bố cục của Fuji Recipe Bench do outlawcode làm cho máy Fujifilm, rồi xây dựng phần xử lý Picture Control và xuất file NP3 riêng cho Nikon Zf. Cảm ơn outlawcode đã chia sẻ dự án gốc với cộng đồng.
+Fuji Recipe Bench cho macOS — https://github.com/outlawcode/fuji-recipe-bench
+Fuji Recipe Bench cho Windows — https://github.com/outlawcode/fuji-recipe-bench-windows
+
+App chạy trên Windows và macOS, có sẵn 353 recipe để dùng ngoại tuyến. Anh em mở một tấm JPEG hoặc NEF, chọn hai ba màu đang phân vân rồi kéo vạch Before/After để so với ảnh gốc. Ví dụ, với một tấm chân dung, anh em có thể thử Portra 160 và Portra 400 trên cùng khuôn mặt rồi chọn bản hợp tông da hơn.
+
+Khi ưng màu, anh em xuất file Picture Control (.NP3) ra thẻ nhớ, rồi chọn ô C1–C9 trên Zf để nạp. App cũng có phiếu ghi cân bằng trắng và Active D-Lighting để anh em đặt trên thân máy. Anh em dùng recipe Flexible Color cần firmware Zf C 2.00 trở lên.
+
+Mã nguồn và bản tải cho Windows, Mac Apple Silicon và Mac Intel có ở đây.
+https://github.com/tungnv107/nikon-recipes-studio
+
+Nếu anh em thử trên Zf, mình rất muốn xem ảnh JPEG chụp thẳng từ máy. Anh em chia sẻ tên recipe và điều kiện ánh sáng cùng ảnh nhé, để mọi người có thể thử lại.
