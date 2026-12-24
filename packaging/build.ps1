@@ -3,13 +3,15 @@ param(
     [ValidateSet('win-x64', 'osx-arm64', 'osx-x64')][string[]] $Targets = @('win-x64', 'osx-arm64', 'osx-x64'),
     [string] $RcCodesign = 'rcodesign',
     [string] $Vpk,
-    [string] $MacSigningIdentity
+    [string] $MacSigningIdentity,
+    [string] $OutputDirectory
 )
 $ErrorActionPreference = 'Stop'
 if ($MacSigningIdentity -and !$IsMacOS) { throw 'Developer ID signing requires this script to run on macOS.' }
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $project = Join-Path $root 'src/ZfRecipe/ZfRecipe.csproj'
-$dist = [IO.Directory]::CreateDirectory((Join-Path $root 'dist')).FullName
+if (!$OutputDirectory) { $OutputDirectory = Join-Path $root 'dist' }
+$dist = [IO.Directory]::CreateDirectory($OutputDirectory).FullName
 $build = [IO.Directory]::CreateDirectory((Join-Path $root '.build')).FullName
 dotnet restore $project --locked-mode
 if ($LASTEXITCODE) { throw 'NuGet restore failed.' }

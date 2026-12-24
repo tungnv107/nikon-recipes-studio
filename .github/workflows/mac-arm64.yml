@@ -50,13 +50,14 @@ jobs:
           rm -f "$RUNNER_TEMP/signing.p12" "$RUNNER_TEMP/notary.p8"
       - name: Build Apple Silicon app
         shell: pwsh
-        run: ./packaging/build.ps1 -Targets osx-arm64 -MacSigningIdentity $env:MAC_SIGNING_IDENTITY
+        run: ./packaging/build.ps1 -Targets osx-arm64 -MacSigningIdentity $env:MAC_SIGNING_IDENTITY -OutputDirectory "$env:RUNNER_TEMP/package"
       - name: Notarize and staple
         if: inputs.distribution
         shell: bash
         run: |
           set -euo pipefail
-          archive=(dist/*-osx-arm64.zip)
+          archive=("$RUNNER_TEMP"/package/*-osx-arm64.zip)
+          test "${#archive[@]}" -eq 1
           xcrun notarytool submit "${archive[0]}" --keychain "$RUNNER_TEMP/release.keychain-db" --keychain-profile zf-notary --wait --timeout 30m --output-format json > "$RUNNER_TEMP/notary.json"
           jq -er '.status == "Accepted"' "$RUNNER_TEMP/notary.json"
           work="$(mktemp -d)"
@@ -69,7 +70,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: apple-silicon-${{ inputs.distribution && 'distribution' || 'test' }}
-          path: dist/*-osx-arm64.zip
+          path: ${{ runner.temp }}/package/*-osx-arm64.zip
           if-no-files-found: error
   launch:
     needs: build
@@ -84,8 +85,8 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: apple-silicon-${{ inputs.distribution && 'distribution' || 'test' }}
-          path: dist
+          path: ${{ runner.temp }}/package
       - name: Verify the packaged app and open it with Launch Services
         env:
           DISTRIBUTION: ${{ inputs.distribution }}
-        run: bash packaging/test-mac-arm64.sh dist/*-osx-arm64.zip
+        run: bash packaging/test-mac-arm64.sh "$RUNNER_TEMP"/package/*-osx-arm64.zip

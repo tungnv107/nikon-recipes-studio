@@ -7,8 +7,8 @@ work="$(mktemp -d)"
 ditto -x -k "$1" "$work"
 app="$work/Zf Recipe Studio.app"
 binary="$app/Contents/MacOS/ZfRecipe"
-lipo -verify_arch arm64 "$binary"
-lipo -verify_arch arm64 "$app/Contents/MacOS/dcraw_emu"
+lipo "$binary" -verify_arch arm64
+lipo "$app/Contents/MacOS/dcraw_emu" -verify_arch arm64
 test -x "$app/Contents/MacOS/dcraw_emu"
 codesign --verify --deep --strict --verbose=2 "$app"
 if [[ "${DISTRIBUTION:-false}" == true ]]; then
